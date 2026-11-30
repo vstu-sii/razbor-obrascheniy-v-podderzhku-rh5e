@@ -1,0 +1,13 @@
+{
+  "utc": "2026-11-20T12:52:41.813905+00:00",
+  "scope": "isolated local PostgreSQL; not public Render",
+  "revision": "5a97903a6edf64ccc1014bd6ad57bc54cef2fb48",
+  "proposal_id": "1ec6c25b-9fc8-44d5-852f-df0e809c5e6c",
+  "job_id": "fa91b065-7f30-40c1-9023-663fc37c7218",
+  "card_and_review_identical": true,
+  "sha256_before": "ac39a103a99b442cb62526fe3cbacd4d41ab9d295d249f04bfb4705757a5aeaa",
+  "sha256_after": "ac39a103a99b442cb62526fe3cbacd4d41ab9d295d249f04bfb4705757a5aeaa",
+  "reviews": 1,
+  "authenticated_access_preserved": true,
+  "external_model_calls": 0
+}

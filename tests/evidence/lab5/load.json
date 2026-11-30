@@ -1,0 +1,2082 @@
+{
+  "scope": "private_local_TestClient_SQLite_actual_queue_extractive_not_network_load_or_LLM_capacity",
+  "profiles": [
+    {
+      "concurrent_clients": 1,
+      "requests": 100,
+      "warmup": 10,
+      "warmup_ok": 10,
+      "successes": 100,
+      "errors": 0,
+      "elapsed_seconds": 4.735722499994154,
+      "completed_per_second": 21.11610213650049,
+      "p50_ms": 42.757800001709256,
+      "p95_ms": 85.72089999506716,
+      "worker_errors": [],
+      "observations": [
+        {
+          "ok": true,
+          "latency_ms": 94.0346999996109,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 34.43680000054883,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 52.36690000310773,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 26.991200000338722,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 28.361800003040116,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 30.539600003976375,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 39.351500003249384,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 30.576199998904485,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 69.20479999826057,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 29.67200000421144,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 45.77699999936158,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 45.443700000760145,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 42.46599999896716,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 46.35680000501452,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 49.43210000055842,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 31.297200002882164,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 33.03149999555899,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 24.534500000299886,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 49.31460000079824,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 39.939499998581596,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 36.947099993994925,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 44.59530000167433,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 37.016800000856165,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 29.90739999950165,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 27.914799997233786,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 75.27549999940675,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 30.79569999681553,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 27.608099997451063,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 36.75479999947129,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 24.834399999235757,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 53.54129999614088,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 59.14449999545468,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 54.81419999705395,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 45.472700003301725,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 37.73840000212658,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 30.81680000468623,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 45.828499998606276,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 29.705900000408292,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 73.88630000059493,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 42.757800001709256,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 42.84439999901224,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 71.14700000238372,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 29.79619999678107,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 25.760999997146428,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 43.50739999790676,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 83.73619999474613,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 36.08920000260696,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 90.03249999659602,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 40.365000000747386,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 30.890399997588247,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 35.666499999933876,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 39.18770000018412,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 29.385000001639128,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 41.46089999994729,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 28.674599998339545,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 24.864299994078465,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 34.435200002917554,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 41.66119999717921,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 31.270499996026047,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 45.58039999392349,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 40.4495999973733,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 36.915599994244985,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 59.78340000001481,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 42.03319999942323,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 51.961200006189756,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 33.34729999914998,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 72.45390000025509,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 46.88689999602502,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 67.4247999995714,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 50.57159999705618,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 41.56009999860544,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 45.26120000082301,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 57.1360999965691,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 45.94899999938207,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 46.443300001556054,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 79.97030000115046,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 51.43819999648258,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 54.093400001875125,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 55.67670000164071,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 65.56819999968866,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 20.482699997955933,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 36.830000004556496,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 44.78299999755109,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 29.17189999425318,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 85.72089999506716,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 63.1712999966112,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 59.41829999937909,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 47.964700002921745,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 77.77859999623615,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 86.80670000467217,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 120.81599999510217,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 88.78550000372343,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 53.81629999465076,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 85.23129999957746,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 31.248600003891625,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 32.554800003708806,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 37.55079999973532,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 48.86869999609189,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 30.607599997892976,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 71.68800000363262,
+          "state": "ready"
+        }
+      ]
+    },
+    {
+      "concurrent_clients": 2,
+      "requests": 100,
+      "warmup": 10,
+      "warmup_ok": 10,
+      "successes": 100,
+      "errors": 0,
+      "elapsed_seconds": 5.372433600001386,
+      "completed_per_second": 18.61353856471566,
+      "p50_ms": 53.635900003428105,
+      "p95_ms": 252.54929999937303,
+      "worker_errors": [],
+      "observations": [
+        {
+          "ok": true,
+          "latency_ms": 38.61759999563219,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 185.87660000048345,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 652.9713999989326,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 30.39149999676738,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 35.7882000025711,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 58.317600000009406,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 39.07470000558533,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 27.833100000862032,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 28.113599997595884,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 31.62470000097528,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 31.04870000242954,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 30.803199995716568,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 42.28770000190707,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 29.53910000360338,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 70.39570000051754,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 79.11919999605743,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 59.26499999623047,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 72.83450000250014,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 84.94079999945825,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 100.70540000015171,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 523.7680999998702,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 57.209999999031425,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 41.7890000026091,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 53.635900003428105,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 48.83970000082627,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 53.870300005655736,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 30.607399996370077,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 33.32640000007814,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 84.17780000308994,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 46.0806000046432,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 68.31830000010086,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 236.37479999888455,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 122.21370000042953,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 30.75449999596458,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 65.12289999955101,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 135.65740000194637,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 165.04839999834076,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 311.6691000032006,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 92.28889999940293,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 30.399899995245505,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 29.5754000035231,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 39.32419999910053,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 39.04529999999795,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 62.25550000090152,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 164.86530000111088,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 107.37019999942277,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 30.832199998258147,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 127.94289999874309,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 45.79480000393232,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 129.96450000355253,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 252.54929999937303,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 95.56760000123177,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 35.05630000290694,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 52.46039999474306,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 86.42419999523554,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 68.62620000174502,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 72.09400000283495,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 89.50000000186265,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 2470.6112000058056,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 60.87719999777619,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 30.784800001129042,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 45.206300004792865,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 102.44869999587536,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 34.28159999748459,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 29.822800002875738,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 41.5184000012232,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 42.76609999942593,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 41.49170000164304,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 39.15609999967273,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 53.234400002111215,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 29.23960000043735,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 47.70509999798378,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 56.28529999376042,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 61.77719999686815,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 108.96539999521337,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 94.97419999388512,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 87.99450000515208,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 61.62210000184132,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 370.46250000275904,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 32.48560000065481,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 52.27430000377353,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 79.84399999986636,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 47.97829999733949,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 31.638599997677375,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 39.65790000074776,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 47.94699999911245,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 48.66720000427449,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 58.11069999617757,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 55.5227999939234,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 47.82179999892833,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 56.268799999088515,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 58.9070999994874,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 52.64510000415612,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 39.99060000205645,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 83.16560000093887,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 39.79380000237143,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 38.14470000361325,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 42.36519999540178,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 97.47280000010505,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 171.4871999938623,
+          "state": "ready"
+        }
+      ]
+    },
+    {
+      "concurrent_clients": 4,
+      "requests": 100,
+      "warmup": 10,
+      "warmup_ok": 10,
+      "successes": 100,
+      "errors": 0,
+      "elapsed_seconds": 6.465131000004476,
+      "completed_per_second": 15.467590679899722,
+      "p50_ms": 99.71170000062557,
+      "p95_ms": 807.5871000037296,
+      "worker_errors": [],
+      "observations": [
+        {
+          "ok": true,
+          "latency_ms": 185.91079999896465,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 200.38980000390438,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 403.06109999801265,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 3660.896399997,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 123.75949999841396,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 340.5071000015596,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 61.567199998535216,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 30.87229999800911,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 46.067900002526585,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 198.6918999973568,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 278.4637000004295,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 92.18990000226768,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 75.34810000652215,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 216.04369999840856,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 591.4813999988837,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 472.87040000082925,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 765.6366000010166,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 496.0819000043557,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 1091.361599996162,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 416.5747000006377,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 118.8927999974112,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 30.95430000394117,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 31.73360000073444,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 55.66710000130115,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 35.54989999975078,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 48.903900002187584,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 118.03499999950873,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 407.98479999648407,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 48.76620000140974,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 38.437399998656474,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 40.29439999430906,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 48.43249999976251,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 31.918400003632996,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 62.985299999127164,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 74.56739999906858,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 82.76160000241362,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 631.6178999986732,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 105.28480000357376,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 53.86109999381006,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 79.65120000153547,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 168.18390000116779,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 160.97810000064783,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 99.71170000062557,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 1677.58579999645,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 323.52159999572905,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 141.34529999864753,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 118.09029999858467,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 88.28089999587974,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 105.84299999754876,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 100.72580000269227,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 91.4626000012504,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 69.54949999635573,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 72.66049999452662,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 2996.3429999988875,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 50.48519999400014,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 53.26050000439864,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 32.303799998771865,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 78.97049999883166,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 133.96949999878416,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 150.79630000400357,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 146.0319999969215,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 82.34860000084154,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 1135.0318000040716,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 80.29639999585925,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 47.7820999949472,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 33.89189999870723,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 39.91649999807123,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 56.50679999962449,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 72.5356000039028,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 31.593399995472282,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 32.11169999849517,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 57.47300000075484,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 139.1315000000759,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 44.41370000131428,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 30.468900004052557,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 73.74880000133999,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 84.65469999646302,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 145.20850000553764,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 151.79109999735374,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 169.83530000288738,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 94.18549999827519,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 87.5813999955426,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 807.5871000037296,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 63.756600000488106,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 135.67070000135573,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 173.7474999972619,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 166.2757000012789,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 143.36370000091847,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 109.18349999701604,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 102.90970000642119,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 104.59589999663876,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 199.97110000258544,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 200.1853999972809,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 535.2297999997973,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 453.4860999992816,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 152.8046999956132,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 23.881300003267825,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 45.93499999464257,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 47.76990000391379,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 80.676500001573,
+          "state": "ready"
+        }
+      ]
+    },
+    {
+      "concurrent_clients": 8,
+      "requests": 100,
+      "warmup": 10,
+      "warmup_ok": 10,
+      "successes": 98,
+      "errors": 2,
+      "elapsed_seconds": 9.975949600004242,
+      "completed_per_second": 9.823626213985516,
+      "p50_ms": 166.04249999363674,
+      "p95_ms": 3828.8427000006777,
+      "worker_errors": [
+        "OperationalError"
+      ],
+      "observations": [
+        {
+          "ok": true,
+          "latency_ms": 239.8075999954017,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 4548.358100000769,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 1841.912299998512,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 5248.364799997944,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 1557.2073000003002,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 521.3182000006782,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 2224.0247999943676,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 1986.095000000205,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 1526.7267000017455,
+          "state": "ready"
+        },
+        {
+          "ok": false,
+          "latency_ms": 5700.647500001651,
+          "state": "AssertionError"
+        },
+        {
+          "ok": true,
+          "latency_ms": 794.5716999965953,
+          "state": "ready"
+        },
+        {
+          "ok": false,
+          "latency_ms": 5723.449299999629,
+          "state": "AssertionError"
+        },
+        {
+          "ok": true,
+          "latency_ms": 147.1224999986589,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 98.0489000066882,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 148.9789999977802,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 177.96329999691807,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 199.1654000012204,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 166.04249999363674,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 341.82130000408506,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 2029.709999995248,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 300.59590000018943,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 366.7332000040915,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 273.80669999547536,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 1592.0428000026732,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 191.27149999985704,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 427.58970000431873,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 68.89400000363821,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 28.437200002372265,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 37.57600000244565,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 31.730800001241732,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 55.66520000138553,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 39.153000005171634,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 41.16069999872707,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 115.48450000555022,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 144.3384000012884,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 184.58580000151414,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 166.14259999914793,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 135.8613999982481,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 118.81960000027902,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 104.17089999828022,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 173.36079999950016,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 1572.422999997798,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 109.07330000190996,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 48.2759000005899,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 30.91629999835277,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 39.148999996541534,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 32.44329999870388,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 41.99949999747332,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 31.32719999848632,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 62.687999998161104,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 3828.8427000006777,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 237.72669999743812,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 279.4948000009754,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 150.8444999999483,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 3097.0764000012423,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 99.53210000094259,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 699.2855000062264,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 44.853799998236354,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 31.18729999550851,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 49.60859999846434,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 36.76880000421079,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 42.18570000375621,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 33.59939999791095,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 36.69300000183284,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 55.74390000401763,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 56.315099995117635,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 56.72739999863552,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 40.996899995661806,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 103.14360000484157,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 4078.5175999990315,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 250.10080000356538,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 322.40119999914896,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 3178.914000003715,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 238.6283000014373,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 205.27690000017174,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 4148.606399998243,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 93.86870000162162,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 64.61590000253636,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 53.73929999768734,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 398.12419999361737,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 96.95990000182064,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 48.078300002089236,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 85.99819999653846,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 46.80519999965327,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 70.81119999929797,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 284.4057999973302,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 47.89180000079796,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 56.08660000143573,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 206.28540000325302,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 295.4173999969498,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 131.11280000157421,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 178.3620999995037,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 231.21189999801572,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 247.670199998538,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 666.7443999976967,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 326.36339999589836,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 401.8041000017547,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 368.58500000380445,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 291.5403000006336,
+          "state": "ready"
+        },
+        {
+          "ok": true,
+          "latency_ms": 340.2598000029684,
+          "state": "ready"
+        }
+      ]
+    }
+  ],
+  "queue_boundary": {
+    "configured_max_pending": 100,
+    "accepted": 100,
+    "overflow_http_status": 503,
+    "jobs_after_overflow": 100
+  },
+  "external_model_calls": 0,
+  "test_configuration": {
+    "workers": 2,
+    "max_running": 2,
+    "rpm": 10000,
+    "daily_requests": 10000,
+    "pending": 100
+  },
+  "limitation": "Observed throughput is not an estimate of production hardware or external model capacity; quota bypass is test configuration only"
+}

@@ -1,0 +1,13 @@
+{
+  "total": 13,
+  "comparable": 10,
+  "mode_matches": 10,
+  "incomplete_cases": [
+    "history",
+    "known_error",
+    "missing_code"
+  ],
+  "full_historical_replay_verified": false,
+  "semantic_acceptance_complete": false,
+  "note": "Original labels unchanged. Missing saved Sol outputs prevent full historical comparison."
+}

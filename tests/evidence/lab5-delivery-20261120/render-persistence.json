@@ -1,0 +1,21 @@
+{
+  "utc": "2026-11-24T13:26:49.851001+00:00",
+  "revision": "5a97903a6edf64ccc1014bd6ad57bc54cef2fb48",
+  "cases": [
+    {
+      "proposal_id": "920fd254-2d0c-4134-90cc-9ae45671fb22",
+      "reviews": 0,
+      "sha256": "502cd82d00d67de7e8de1ef4f045892fbe7b359af71da53b5aac2971329aa1a5"
+    },
+    {
+      "proposal_id": "dce4c9c0-5fc7-432f-b5ab-796274bdd20e",
+      "reviews": 1,
+      "sha256": "ca6e53a7b5d5611ce0b910c0c47e0b04abaa65efec9b402e9722ee103222d2a8"
+    }
+  ],
+  "model_calls": 0,
+  "before_utc": "2026-11-24T13:26:10.053793+00:00",
+  "identical_after_restart": true,
+  "restart_event": "Service restarted by you November 24, 2026 at 4:26 PM",
+  "render_events": "https://dashboard.render.com/web/srv-dbfn5jou01pc73bs8llg/events"
+}

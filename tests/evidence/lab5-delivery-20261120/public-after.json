@@ -1,0 +1,49 @@
+{
+  "utc": "2026-11-20T12:53:33.100978+00:00",
+  "url": "https://siiski-volchkova-shared-repository-ic7x.onrender.com",
+  "expected_revision": "5a97903a6edf64ccc1014bd6ad57bc54cef2fb48",
+  "checks": [
+    {
+      "path": "/health",
+      "http_status": 200,
+      "latency_ms": 475.207,
+      "health": {
+        "status": "ok",
+        "baseline_mode": "cascade",
+        "architecture": "event-queue-v1",
+        "infrastructure": "lab04",
+        "revision": "5a97903a6edf64ccc1014bd6ad57bc54cef2fb48"
+      },
+      "passed": true
+    },
+    {
+      "path": "/",
+      "http_status": 200,
+      "latency_ms": 110.055,
+      "passed": true
+    },
+    {
+      "path": "/api/proposals",
+      "http_status": 401,
+      "latency_ms": 185.373,
+      "passed": true
+    },
+    {
+      "path": "/api/tickets",
+      "http_status": 401,
+      "latency_ms": 271.04,
+      "passed": true
+    },
+    {
+      "path": "/metrics",
+      "http_status": 401,
+      "latency_ms": 211.588,
+      "passed": true
+    }
+  ],
+  "authenticated_writes": false,
+  "new_model_calls": 0,
+  "public_card_persistence_verified": false,
+  "public_card_persistence_blocker": "Existing operator authorization unavailable; Render GitHub sign-in repeatedly fails with network errors.",
+  "read_only_smoke_passed": true
+}

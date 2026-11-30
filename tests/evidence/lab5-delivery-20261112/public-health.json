@@ -1,0 +1,109 @@
+{
+  "scope": "read-only public health samples, not continuous uptime",
+  "url": "https://siiski-volchkova-shared-repository-ic7x.onrender.com/health",
+  "start_utc": "2026-11-12T12:23:00.127357+00:00",
+  "samples": [
+    {
+      "utc": "2026-11-12T12:23:00.577822+00:00",
+      "ok": false,
+      "error": "ReadTimeout",
+      "latency_ms": 20635.461699999723
+    },
+    {
+      "utc": "2026-11-12T12:23:51.214259+00:00",
+      "http_status": 200,
+      "ok": true,
+      "revision": "597a8f623afb80e18be686ca6784d5ce1c2b0107",
+      "baseline_mode": "extractive",
+      "latency_ms": 380.37029999941296
+    },
+    {
+      "utc": "2026-11-12T12:24:21.595519+00:00",
+      "http_status": 200,
+      "ok": true,
+      "revision": "597a8f623afb80e18be686ca6784d5ce1c2b0107",
+      "baseline_mode": "extractive",
+      "latency_ms": 322.52669999979844
+    },
+    {
+      "utc": "2026-11-12T12:24:51.918641+00:00",
+      "http_status": 200,
+      "ok": true,
+      "revision": "597a8f623afb80e18be686ca6784d5ce1c2b0107",
+      "baseline_mode": "extractive",
+      "latency_ms": 472.9630999991059
+    },
+    {
+      "utc": "2026-11-12T12:25:22.392458+00:00",
+      "http_status": 200,
+      "ok": true,
+      "revision": "597a8f623afb80e18be686ca6784d5ce1c2b0107",
+      "baseline_mode": "extractive",
+      "latency_ms": 534.4378000008874
+    },
+    {
+      "utc": "2026-11-12T12:25:52.927702+00:00",
+      "http_status": 200,
+      "ok": true,
+      "revision": "597a8f623afb80e18be686ca6784d5ce1c2b0107",
+      "baseline_mode": "extractive",
+      "latency_ms": 463.89880000060657
+    },
+    {
+      "utc": "2026-11-12T12:26:23.392956+00:00",
+      "http_status": 200,
+      "ok": true,
+      "revision": "597a8f623afb80e18be686ca6784d5ce1c2b0107",
+      "baseline_mode": "extractive",
+      "latency_ms": 480.14060000059544
+    },
+    {
+      "utc": "2026-11-12T12:26:53.873738+00:00",
+      "http_status": 200,
+      "ok": true,
+      "revision": "597a8f623afb80e18be686ca6784d5ce1c2b0107",
+      "baseline_mode": "extractive",
+      "latency_ms": 882.9018999986147
+    },
+    {
+      "utc": "2026-11-12T12:27:24.757494+00:00",
+      "http_status": 200,
+      "ok": true,
+      "revision": "597a8f623afb80e18be686ca6784d5ce1c2b0107",
+      "baseline_mode": "extractive",
+      "latency_ms": 276.881300000241
+    },
+    {
+      "utc": "2026-11-12T12:27:55.035118+00:00",
+      "http_status": 200,
+      "ok": true,
+      "revision": "597a8f623afb80e18be686ca6784d5ce1c2b0107",
+      "baseline_mode": "extractive",
+      "latency_ms": 472.4270000006072
+    },
+    {
+      "utc": "2026-11-12T12:28:25.508484+00:00",
+      "http_status": 200,
+      "ok": true,
+      "revision": "597a8f623afb80e18be686ca6784d5ce1c2b0107",
+      "baseline_mode": "extractive",
+      "latency_ms": 569.6055000007618
+    },
+    {
+      "utc": "2026-11-12T12:28:56.078940+00:00",
+      "http_status": 200,
+      "ok": true,
+      "revision": "597a8f623afb80e18be686ca6784d5ce1c2b0107",
+      "baseline_mode": "extractive",
+      "latency_ms": 299.93130000002566
+    }
+  ],
+  "authenticated_writes": false,
+  "new_deploy": false,
+  "end_utc": "2026-11-12T12:28:56.378164+00:00",
+  "successful": 11,
+  "total": 12,
+  "sample_availability": 0.9166666666666666,
+  "p50_ms": 472.4270000006072,
+  "p95_ms": 882.9018999986147
+}

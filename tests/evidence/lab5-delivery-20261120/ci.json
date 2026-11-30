@@ -1,0 +1,209 @@
+{
+  "revision": "5a97903a6edf64ccc1014bd6ad57bc54cef2fb48",
+  "utc": "2026-11-20T12:57:00.256026+00:00",
+  "total": 40,
+  "pending": 0,
+  "failed": [],
+  "checks": [
+    {
+      "name": "deploy",
+      "conclusion": "skipped",
+      "html_url": "https://github.com/SIISKI/siiski_volchkova_shared_repository/actions/runs/44738900897/job/136298571802"
+    },
+    {
+      "name": "deploy",
+      "conclusion": "success",
+      "html_url": "https://github.com/SIISKI/siiski_volchkova_shared_repository/actions/runs/44738971346/job/136298453114"
+    },
+    {
+      "name": "cascade / cascade-browser",
+      "conclusion": "success",
+      "html_url": "https://github.com/SIISKI/siiski_volchkova_shared_repository/actions/runs/44738971346/job/136297456037"
+    },
+    {
+      "name": "quality / postgres-event-scenarios",
+      "conclusion": "success",
+      "html_url": "https://github.com/SIISKI/siiski_volchkova_shared_repository/actions/runs/44738971346/job/136297455752"
+    },
+    {
+      "name": "quality / full-evals-and-security",
+      "conclusion": "success",
+      "html_url": "https://github.com/SIISKI/siiski_volchkova_shared_repository/actions/runs/44738971346/job/136297455673"
+    },
+    {
+      "name": "cascade / cascade-postgres",
+      "conclusion": "success",
+      "html_url": "https://github.com/SIISKI/siiski_volchkova_shared_repository/actions/runs/44738971346/job/136297455571"
+    },
+    {
+      "name": "build",
+      "conclusion": "success",
+      "html_url": "https://github.com/SIISKI/siiski_volchkova_shared_repository/actions/runs/44738971346/job/136297455025"
+    },
+    {
+      "name": "quality / postgres-event-scenarios",
+      "conclusion": "success",
+      "html_url": "https://github.com/SIISKI/siiski_volchkova_shared_repository/actions/runs/44738900897/job/136297208158"
+    },
+    {
+      "name": "quality / full-evals-and-security",
+      "conclusion": "success",
+      "html_url": "https://github.com/SIISKI/siiski_volchkova_shared_repository/actions/runs/44738900897/job/136297208129"
+    },
+    {
+      "name": "cascade-release / cascade-browser",
+      "conclusion": "success",
+      "html_url": "https://github.com/SIISKI/siiski_volchkova_shared_repository/actions/runs/44738900849/job/136297208107"
+    },
+    {
+      "name": "cascade / cascade-postgres",
+      "conclusion": "success",
+      "html_url": "https://github.com/SIISKI/siiski_volchkova_shared_repository/actions/runs/44738900897/job/136297207945"
+    },
+    {
+      "name": "cascade / cascade-browser",
+      "conclusion": "success",
+      "html_url": "https://github.com/SIISKI/siiski_volchkova_shared_repository/actions/runs/44738900897/job/136297207931"
+    },
+    {
+      "name": "cascade-release / cascade-postgres",
+      "conclusion": "success",
+      "html_url": "https://github.com/SIISKI/siiski_volchkova_shared_repository/actions/runs/44738900849/job/136297207841"
+    },
+    {
+      "name": "reproducible-container",
+      "conclusion": "success",
+      "html_url": "https://github.com/SIISKI/siiski_volchkova_shared_repository/actions/runs/44738900849/job/136297207836"
+    },
+    {
+      "name": "release-evals",
+      "conclusion": "success",
+      "html_url": "https://github.com/SIISKI/siiski_volchkova_shared_repository/actions/runs/44738900849/job/136297207827"
+    },
+    {
+      "name": "build",
+      "conclusion": "success",
+      "html_url": "https://github.com/SIISKI/siiski_volchkova_shared_repository/actions/runs/44738900897/job/136297207585"
+    },
+    {
+      "name": "cascade-monitoring",
+      "conclusion": "success",
+      "html_url": "https://github.com/SIISKI/siiski_volchkova_shared_repository/actions/runs/44738900849/job/136297207446"
+    },
+    {
+      "name": "cascade-postgres",
+      "conclusion": "success",
+      "html_url": "https://github.com/SIISKI/siiski_volchkova_shared_repository/actions/runs/44738900874/job/136297207399"
+    },
+    {
+      "name": "runtime",
+      "conclusion": "success",
+      "html_url": "https://github.com/SIISKI/siiski_volchkova_shared_repository/actions/runs/44738900853/job/136297207196"
+    },
+    {
+      "name": "Repository sanity",
+      "conclusion": "success",
+      "html_url": "https://github.com/SIISKI/siiski_volchkova_shared_repository/actions/runs/44738900911/job/136297207086"
+    },
+    {
+      "name": "cascade-browser",
+      "conclusion": "success",
+      "html_url": "https://github.com/SIISKI/siiski_volchkova_shared_repository/actions/runs/44738900874/job/136297206990"
+    },
+    {
+      "name": "standalone-quality",
+      "conclusion": "success",
+      "html_url": "https://github.com/SIISKI/siiski_volchkova_shared_repository/actions/runs/44738900708/job/136297206891"
+    },
+    {
+      "name": "event-quality",
+      "conclusion": "success",
+      "html_url": "https://github.com/SIISKI/siiski_volchkova_shared_repository/actions/runs/44738900708/job/136297206798"
+    },
+    {
+      "name": "offline-ai",
+      "conclusion": "success",
+      "html_url": "https://github.com/SIISKI/siiski_volchkova_shared_repository/actions/runs/44738900776/job/136297206660"
+    },
+    {
+      "name": "postgres-event-scenarios",
+      "conclusion": "success",
+      "html_url": "https://github.com/SIISKI/siiski_volchkova_shared_repository/actions/runs/44738900648/job/136297206547"
+    },
+    {
+      "name": "historical-LAB03-evals",
+      "conclusion": "success",
+      "html_url": "https://github.com/SIISKI/siiski_volchkova_shared_repository/actions/runs/44738900708/job/136297206492"
+    },
+    {
+      "name": "delivery-reliability",
+      "conclusion": "success",
+      "html_url": "https://github.com/SIISKI/siiski_volchkova_shared_repository/actions/runs/44738900671/job/136297206215"
+    },
+    {
+      "name": "full-evals-and-security",
+      "conclusion": "success",
+      "html_url": "https://github.com/SIISKI/siiski_volchkova_shared_repository/actions/runs/44738900648/job/136297206109"
+    },
+    {
+      "name": "cascade-release / cascade-browser",
+      "conclusion": "success",
+      "html_url": "https://github.com/SIISKI/siiski_volchkova_shared_repository/actions/runs/44738892968/job/136297181190"
+    },
+    {
+      "name": "cascade-release / cascade-browser",
+      "conclusion": "success",
+      "html_url": "https://github.com/SIISKI/siiski_volchkova_shared_repository/actions/runs/44738891146/job/136297181176"
+    },
+    {
+      "name": "cascade-release / cascade-postgres",
+      "conclusion": "success",
+      "html_url": "https://github.com/SIISKI/siiski_volchkova_shared_repository/actions/runs/44738891146/job/136297181076"
+    },
+    {
+      "name": "cascade-release / cascade-postgres",
+      "conclusion": "success",
+      "html_url": "https://github.com/SIISKI/siiski_volchkova_shared_repository/actions/runs/44738892968/job/136297181005"
+    },
+    {
+      "name": "release-evals",
+      "conclusion": "success",
+      "html_url": "https://github.com/SIISKI/siiski_volchkova_shared_repository/actions/runs/44738892968/job/136297180873"
+    },
+    {
+      "name": "cascade-monitoring",
+      "conclusion": "success",
+      "html_url": "https://github.com/SIISKI/siiski_volchkova_shared_repository/actions/runs/44738892968/job/136297180707"
+    },
+    {
+      "name": "delivery-reliability",
+      "conclusion": "success",
+      "html_url": "https://github.com/SIISKI/siiski_volchkova_shared_repository/actions/runs/44738892989/job/136297180582"
+    },
+    {
+      "name": "reproducible-container",
+      "conclusion": "success",
+      "html_url": "https://github.com/SIISKI/siiski_volchkova_shared_repository/actions/runs/44738892968/job/136297180428"
+    },
+    {
+      "name": "reproducible-container",
+      "conclusion": "success",
+      "html_url": "https://github.com/SIISKI/siiski_volchkova_shared_repository/actions/runs/44738891146/job/136297177310"
+    },
+    {
+      "name": "release-evals",
+      "conclusion": "success",
+      "html_url": "https://github.com/SIISKI/siiski_volchkova_shared_repository/actions/runs/44738891146/job/136297176806"
+    },
+    {
+      "name": "cascade-monitoring",
+      "conclusion": "success",
+      "html_url": "https://github.com/SIISKI/siiski_volchkova_shared_repository/actions/runs/44738891146/job/136297176339"
+    },
+    {
+      "name": "delivery-reliability",
+      "conclusion": "success",
+      "html_url": "https://github.com/SIISKI/siiski_volchkova_shared_repository/actions/runs/44738891076/job/136297173886"
+    }
+  ]
+}

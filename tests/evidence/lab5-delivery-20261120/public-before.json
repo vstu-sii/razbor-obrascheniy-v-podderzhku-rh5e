@@ -1,0 +1,39 @@
+{
+  "scope": "read-only public health samples, not continuous uptime",
+  "url": "https://siiski-volchkova-shared-repository-ic7x.onrender.com/health",
+  "start_utc": "2026-11-20T12:39:43.357047+00:00",
+  "samples": [
+    {
+      "utc": "2026-11-20T12:39:43.702520+00:00",
+      "http_status": 200,
+      "ok": true,
+      "revision": "d41349ffd86f749506987bcc398b0a5fa3239917",
+      "baseline_mode": "cascade",
+      "latency_ms": 17777.956100000665
+    },
+    {
+      "utc": "2026-11-20T12:40:01.481777+00:00",
+      "http_status": 200,
+      "ok": true,
+      "revision": "d41349ffd86f749506987bcc398b0a5fa3239917",
+      "baseline_mode": "cascade",
+      "latency_ms": 174.05259999941336
+    },
+    {
+      "utc": "2026-11-20T12:40:01.656043+00:00",
+      "http_status": 200,
+      "ok": true,
+      "revision": "d41349ffd86f749506987bcc398b0a5fa3239917",
+      "baseline_mode": "cascade",
+      "latency_ms": 148.56180000060704
+    }
+  ],
+  "authenticated_writes": false,
+  "new_deploy": false,
+  "end_utc": "2026-11-20T12:40:01.805025+00:00",
+  "successful": 3,
+  "total": 3,
+  "sample_availability": 1.0,
+  "p50_ms": 174.05259999941336,
+  "p95_ms": 17777.956100000665
+}

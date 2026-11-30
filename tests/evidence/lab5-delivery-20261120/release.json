@@ -1,0 +1,11 @@
+{
+  "source_inputs_verified": 363,
+  "revision": "5a97903a6edf64ccc1014bd6ad57bc54cef2fb48",
+  "tag": "lab5-release-delivery-2026-11-20-r3",
+  "exact_tag_verified": true,
+  "models": {
+    "mistral": "ministral-14b-2512",
+    "sol": "openai/gpt-5.6-sol"
+  },
+  "scope": "locked input reproducibility, not bit-identical images or vendor model weights"
+}

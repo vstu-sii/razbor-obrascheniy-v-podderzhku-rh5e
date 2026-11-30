@@ -1,0 +1,66 @@
+{
+  "utc": "2026-11-12T12:41:31.346Z",
+  "scope": "isolated synthetic staging, not production",
+  "health": {
+    "status": "ok",
+    "baseline_mode": "cascade",
+    "architecture": "event-queue-v1",
+    "infrastructure": "lab04",
+    "revision": "d019-validation"
+  },
+  "services": [
+    {
+      "name": "lab5-d019-audit-grafana-1",
+      "health": "healthy"
+    },
+    {
+      "name": "lab5-d019-audit-worker-1",
+      "health": "healthy"
+    },
+    {
+      "name": "lab5-d019-audit-ingress-1",
+      "health": "healthy"
+    },
+    {
+      "name": "lab5-d019-audit-prometheus-1",
+      "health": "healthy"
+    },
+    {
+      "name": "lab5-d019-audit-ai-1",
+      "health": "healthy"
+    },
+    {
+      "name": "lab5-d019-audit-app-1",
+      "health": "healthy"
+    },
+    {
+      "name": "lab5-d019-audit-alloy-1",
+      "health": "healthy"
+    },
+    {
+      "name": "lab5-d019-audit-db-1",
+      "health": "healthy"
+    },
+    {
+      "name": "lab5-d019-audit-loki-1",
+      "health": "healthy"
+    },
+    {
+      "name": "lab5-d019-audit-tempo-1",
+      "health": "healthy"
+    },
+    {
+      "name": "lab5-d019-audit-alertmanager-1",
+      "health": "healthy"
+    }
+  ],
+  "prometheus_targets": 1,
+  "providers": [
+    "mistral",
+    "sol"
+  ],
+  "loki_model_logs": true,
+  "tempo_model_traces": true,
+  "active_alerts": [],
+  "external_model_calls": 0
+}

@@ -1,0 +1,20 @@
+[
+  {
+    "database": "sqlite",
+    "from_version": 7,
+    "to_version": 8,
+    "card_preserved": true,
+    "review_preserved": true,
+    "repeated_migration_idempotent": true,
+    "provider_state_persisted": true
+  },
+  {
+    "database": "postgresql",
+    "from_version": 7,
+    "to_version": 8,
+    "card_preserved": true,
+    "review_preserved": true,
+    "repeated_migration_idempotent": true,
+    "provider_state_persisted": true
+  }
+]

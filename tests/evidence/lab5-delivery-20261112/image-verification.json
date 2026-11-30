@@ -1,0 +1,8 @@
+{
+  "python": "3.12.16",
+  "runtime_files_verified": 131,
+  "dependency_lock_matches_image": true,
+  "model_calls": 0,
+  "image_id": "sha256:b692a15a3a0e621a88f0163e5a5d8addaf427793bb1531b00fe86f7caad060f1",
+  "scope": "local validation image, exact tag image is built independently by CI"
+}

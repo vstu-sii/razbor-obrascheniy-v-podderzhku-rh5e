@@ -1,0 +1,31 @@
+# Disposable LAB05 environment only. Never pass this overlay to production.
+x-audit: &audit
+  MODEL_REQUESTS_PER_MINUTE: '10000'
+  MISTRAL_REQUESTS_PER_MINUTE: '10000'
+  MISTRAL_MAX_RUNNING: '2'
+  TOKEN_BUDGET: '1000000000'
+  USER_REQUESTS_PER_DAY: '10000'
+  USER_MODEL_CALLS_PER_DAY: '10000'
+  USER_TOKENS_PER_DAY: '1000000000'
+  ANOMALY_TOKENS_PER_MINUTE: '1000000000'
+  CASCADE_LIVE_ENABLED: 'false'
+  SOL_LIVE_ENABLED: 'false'
+services:
+  app:
+    environment: *audit
+  worker:
+    environment: *audit
+  ai:
+    environment:
+      <<: *audit
+      APP_FACTORY: delivery_fixture:create_ai
+      PYTHONPATH: /audit:/app
+      MISTRAL_API_KEY: ''
+      APIMIRA_API_KEY: ''
+      MODEL_API_KEY: ''
+      LANGFUSE_PUBLIC_KEY: ''
+      LANGFUSE_SECRET_KEY: ''
+      AUDIT_PROVIDER_DELAY_MS: '40'
+    volumes:
+      - ./tests/delivery_fixture.py:/audit/delivery_fixture.py:ro
+      - ./tests:/app/tests:ro
