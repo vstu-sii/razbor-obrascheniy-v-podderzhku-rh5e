@@ -1,3 +1,57 @@
+# Навигация по опубликованным версиям
+
+Корневой compose.dev.yml ниже относится к LAB02 и запускает заглушки.
+Для независимой проверки последнего опубликованного Quality-среза выберите тег
+`lab6-quality-demo-2026-11-26-r1` (SHA `c0d8e441bffdfc184f162d0fce6cb1ae0a3fe72e`).
+Это пакет проверок с отдельно закреплённой тестовой зависимостью LAB05.
+
+## Полный Delivery runtime
+
+Для полного приложения опубликован отдельный пакет
+`lab5-delivery-submission-2026-11-30-r2` (SHA `87129a05077a14f66f802a329eee4cfd7d060056`).
+Это другая версия, чем Quality replay ниже. В новом checkout:
+
+```powershell
+git checkout --detach lab5-delivery-submission-2026-11-30-r2
+docker compose up --build -d --wait
+```
+
+Нужен Docker Compose 2.20+ с поддержкой include. UI: http://localhost:8000/,
+health: http://localhost:8000/health. Подробная инструкция и закреплённые входы —
+[Delivery release](https://github.com/vstu-sii/razbor-obrascheniy-v-podderzhku-rh5e/blob/lab5-delivery-submission-2026-11-30-r2/docs/lab05-delivery-release.md).
+Без провайдерских ключей этот запуск использует extractive baseline;
+для проверки живых моделей нужны секреты из инструкции команды.
+Удаление тестовых данных: `docker compose down -v` только в созданном для проверки проекте.
+
+## Воспроизведение LAB06 на Windows
+
+Требуются Git и Python 3.13, как в quality-lab6.yml. Команды из корня checkout.
+
+```powershell
+git checkout --detach lab6-quality-demo-2026-11-26-r1
+python -m venv .venv
+.\.venv\Scripts\python -m pip install -r tests/evals/requirements.lock
+git clone --no-checkout https://github.com/vstu-sii/razbor-obrascheniy-v-podderzhku-rh5e.git .lab6-runtime
+git -C .lab6-runtime checkout --detach 8f6d9bc0b9ec13ddf6ce6f147ab177258564a51c
+.\.venv\Scripts\python tests/evals/lab6.py --require-tag lab6-quality-demo-2026-11-26-r1 --output ..\lab6-technical
+.\.venv\Scripts\python tests/evals/lab6.py --require-tag lab6-quality-demo-2026-11-26-r1 --require-targets --output ..\lab6-targets
+```
+
+Используйте новые папки результатов при повторном запуске. Technical replay
+проверяет сохранённые ответы и защиту приложения, внешних модельных вызовов нет.
+На 29.11.2026 строгий запуск завершается с кодом 1 из-за mode accuracy 32/38
+при пороге 90%. Это ожидаемое отражение недостигнутого порога.
+См. docs/demo/redteam-check.md и .github/workflows/quality-lab6.yml.
+
+Тестовый snapshot не содержит frontend/index.html для самостоятельного полного UI.
+Для его запуска как обычного веб-приложения нужен отдельный актуальный runtime bundle.
+Публичный стенд указан в tests/evals/lab6.py/public_read_only. Код оператора
+нужно получить у команды вне публичного README. Ключи провайдеров для replay не нужны.
+
+Ниже сохранены инструкции соответствующих исторических версий.
+
+---
+
 # LAB02 / Delivery — событийная архитектура
 
 Обновлено 25.10.2026 под Product: создание обращения и новое сообщение клиента
