@@ -17,6 +17,15 @@
     "runtime_revision": "1a44f7186ef6cb97ed2e5888e9a94bc1a5cae13e",
     "render_auto_deploy_enabled_at_start": false,
     "public_health_http_status": 200,
-    "render_deployment_url": "https://dashboard.render.com/web/srv-dbfn5jou01pc73bs8llg/deploys/dep-dc3aoje7bikc73cldjg0"
+    "render_deployment_url": "https://dashboard.render.com/web/srv-dbfn5jou01pc73bs8llg/deploys/dep-dc3aoje7bikc73cldjg0",
+    "status": "ended_by_redeploy"
+  },
+  "operator_redeploy": {
+    "date_msk": "2026-12-02",
+    "render_deploy_url": "https://dashboard.render.com/web/srv-dbfn5jou01pc73bs8llg/deploys/dep-dc86b8nlk1mc73bb7m4g",
+    "render_status": "deployed",
+    "runtime_revision": "1a44f7186ef6cb97ed2e5888e9a94bc1a5cae13e",
+    "public_health_status": "ok",
+    "operator_login_verified": false
   }
 }
