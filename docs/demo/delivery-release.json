@@ -1,0 +1,31 @@
+{
+  "production_url": "https://siiski-volchkova-shared-repository-ic7x.onrender.com",
+  "demo_date": "2026-11-27",
+  "demo_window_msk": "09:00–09:30",
+  "demo_tag": "lab6-release-delivery-2026-11-26",
+  "candidate_runtime": "1a44f7186ef6cb97ed2e5888e9a94bc1a5cae13e",
+  "freeze_announced_at": "2026-11-26T13:21:22.852979+03:00",
+  "freeze_24h_met": false,
+  "render_auto_deploy": false,
+  "delivery_backup": "assets/demo-backup.webm",
+  "repeat_demo_freeze": {
+    "announcement_url": "https://github.com/vstu-sii/razbor-obrascheniy-v-podderzhku-rh5e/pull/22#issuecomment-7293869942",
+    "announced_at": "2026-12-01T01:27:23+03:00",
+    "earliest_demo_at": "2026-12-02T01:27:23+03:00",
+    "scheduled_demo_at": null,
+    "freeze_24h_met": null,
+    "runtime_revision": "1a44f7186ef6cb97ed2e5888e9a94bc1a5cae13e",
+    "render_auto_deploy_enabled_at_start": false,
+    "public_health_http_status": 200,
+    "render_deployment_url": "https://dashboard.render.com/web/srv-dbfn5jou01pc73bs8llg/deploys/dep-dc3aoje7bikc73cldjg0",
+    "status": "ended_by_redeploy"
+  },
+  "operator_redeploy": {
+    "date_msk": "2026-12-02",
+    "render_deploy_url": "https://dashboard.render.com/web/srv-dbfn5jou01pc73bs8llg/deploys/dep-dc86b8nlk1mc73bb7m4g",
+    "render_status": "deployed",
+    "runtime_revision": "1a44f7186ef6cb97ed2e5888e9a94bc1a5cae13e",
+    "public_health_status": "ok",
+    "operator_login_verified": false
+  }
+}
