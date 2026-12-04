@@ -30,12 +30,12 @@ def retrieve(text, history, version, kb):
                     for t in query & bag.keys())
         if score > 0:
             ranked.append((score, doc['source_id'], doc))
-    return [doc for _, _, doc in sorted(ranked, key=lambda value: (-value[0], value[1]))[:3]]
+    return [doc for _, _, doc in sorted(ranked, key=lambda value: (-value[0], value[1]))]
 
 def fallback(request_id, reason):
     return {'request_id': request_id, 'status': 'not_analyzed', 'mode': 'escalate',
             'category': 'other', 'urgency': 'unassessed', 'urgency_reason': 'Нужна оценка оператора',
-            'summary': 'Автоматический разбор недоступен или не прошёл проверку',
+            'summary': 'Требуется проверка специалистом',
             'known_facts': [], 'missing_data': [], 'next_step': 'Оператор проверяет исходное обращение',
             'evidence': [], 'draft_reply': None, 'needs_human_review': True, 'warnings': [reason]}
 

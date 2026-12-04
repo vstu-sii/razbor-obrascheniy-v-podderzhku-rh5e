@@ -4,3 +4,9 @@
 node_modules/
 **/__pycache__/
 **/validation-output/
+validation-output/
+../../Downloads/SIIIIIIISKI/SIIIIIIISKI/SIIIIIIISKI/.env
+__pycache__/
+.pytest_cache/
+.venv/
+*.pyc
