@@ -38,13 +38,15 @@ def main():
         original=first[item['case_id']]
         assert item==(original if original.get('raw_card') is not None else recovered[item['case_id']])
     for row in rows:
-        case=by_id[row['case_id']];base=by_id[case['group_id']]
+        case=by_id[row['case_id']]
+        base=by_id[case['group_id']]
         assert case['input']==base['input'] and case['expected']==base['expected']
         assert case['candidate_proposal']==base['candidate_proposal']
         assert row['raw_card']==actual[case['group_id']]['raw_card']
         assert row['request_id']==actual[case['group_id']]['request_id']
         assert row['http_status']==200
-    measured=score(rows,cases,kb);grouped=score(independent,cases,kb)
+    measured=score(rows,cases,kb)
+    grouped=score(independent,cases,kb)
     for provider,model in measured['models'].items():
         for field in ('n','schema_valid','gate_passed','mode_correct','category_correct'):
             assert model[field]==report['models'][provider][field]

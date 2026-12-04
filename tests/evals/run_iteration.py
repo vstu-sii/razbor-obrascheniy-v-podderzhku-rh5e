@@ -8,13 +8,14 @@ from pathlib import Path
 import sys
 import time
 
+import httpx
+
 HERE = Path(__file__).resolve().parent
 EVALS = HERE if (HERE / 'free_api.py').exists() else HERE.parent / 'lab03-q-005-gold-review/submission/tests/evals'
 sys.path.insert(0, str(EVALS))
 from evaluate import DATASET, SCHEMA, read_jsonl, score, provenance_gate
 from free_api import generate, load_key, parse_response, mistral_payload
 from run import sources_for
-import httpx
 
 def digest(path):
     return hashlib.sha256(path.read_text(encoding='utf-8').encode()).hexdigest()
