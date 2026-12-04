@@ -18,7 +18,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   quality:
-    uses: ./.github/workflows/quality-gates.yml
+    uses: ./.github/workflows/delivery-quality-gates.yml
   build:
     runs-on: ubuntu-latest
     timeout-minutes: 20

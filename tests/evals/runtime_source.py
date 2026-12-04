@@ -9,10 +9,10 @@ from pathlib import Path
 def checked_runtime():
     value = os.environ.get("LAB04_RUNTIME_ROOT")
     project = (
-        Path(value) if value else Path(__file__).resolve().parents[2]
+        Path(value) if value else Path(__file__).resolve().parents[1] / "runtime"
     ).resolve()
     manifest = json.loads(
-        (Path(__file__).resolve().parents[1] / "runtime-manifest.json").read_text(
+        (Path(__file__).resolve().parents[1] / os.environ.get("LAB04_RUNTIME_MANIFEST", "runtime-manifest.json")).read_text(
             encoding="utf-8"
         )
     )

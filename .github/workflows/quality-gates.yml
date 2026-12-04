@@ -2,7 +2,7 @@ name: LAB04 Quality gates
 on:
   workflow_call:
   push:
-    branches: [main, 'lab4-delivery-infrastructure']
+    branches: [main, 'lab4-quality-safety']
   pull_request:
     branches: [main]
   workflow_dispatch:
@@ -16,7 +16,7 @@ jobs:
       PYTHONDONTWRITEBYTECODE: "1"
       PYTHONUTF8: "1"
       Q_TASK: tests/evals
-      LAB04_RUNTIME_ROOT: ${{ github.workspace }}
+      LAB04_RUNTIME_ROOT: ${{ github.workspace }}/tests/runtime
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
@@ -51,13 +51,13 @@ jobs:
           POSTGRES_USER: audit
           POSTGRES_PASSWORD: synthetic_lab04_only
           POSTGRES_DB: lab04_audit
-        ports: ['18532:5432']
+        ports: ['18093:5432']
         options: >-
           --health-cmd "pg_isready -U audit -d lab04_audit"
           --health-interval 2s --health-timeout 3s --health-retries 30
     env:
       Q_TASK: tests/evals
-      LAB04_RUNTIME_ROOT: ${{ github.workspace }}
+      LAB04_RUNTIME_ROOT: ${{ github.workspace }}/tests/runtime
       PYTHONDONTWRITEBYTECODE: "1"
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683

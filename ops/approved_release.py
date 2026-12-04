@@ -21,7 +21,13 @@ def approve(sha):
     request=urllib.request.Request('https://api.github.com/repos/'+repository+'/commits/'+sha+'/check-runs?per_page=100',
         headers={'Authorization':'Bearer '+os.environ['GITHUB_TOKEN'],'Accept':'application/vnd.github+json'})
     with urllib.request.urlopen(request,timeout=15) as response: runs=json.load(response)['check_runs']
-    for required in ('full-evals-and-security','postgres-event-scenarios'):
+    dedicated_gates = subprocess.run(
+        ['git', 'cat-file', '-e', sha + ':.github/workflows/delivery-quality-gates.yml'],
+        capture_output=True,
+    ).returncode == 0
+    gate_prefix = 'delivery-' if dedicated_gates else ''
+    for required in ('full-evals-and-security', 'postgres-event-scenarios'):
+        required = gate_prefix + required
         matching=[run for run in runs if run['name'].endswith(required)]
         if not matching or matching[0]['conclusion']!='success':
             raise RuntimeError('Rollback revision lacks successful quality gates')
