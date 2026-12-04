@@ -7,7 +7,7 @@ import sys
 
 def operator_token(directory, setting_key='operator_token'):
     """Explicit environment token wins; otherwise reuse a random token on the volume."""
-    configured = os.environ.get({'operator_token':'DEMO_OPERATOR_TOKEN','service_token':'SERVICE_TOKEN','event_secret':'EVENT_SECRET'}[setting_key], '').strip()
+    configured = os.environ.get({'operator_token':'DEMO_OPERATOR_TOKEN','service_token':'SERVICE_TOKEN','event_secret':'EVENT_SECRET','metrics_token':'METRICS_TOKEN'}[setting_key], '').strip()
     if configured:
         return configured
     database_url = os.environ.get('DATABASE_URL', '').strip()
@@ -56,8 +56,9 @@ if __name__ == '__main__':
     os.environ['DEMO_OPERATOR_TOKEN'] = operator_token(os.environ.get('TOKEN_DIRECTORY', '/data'))
     os.environ['SERVICE_TOKEN'] = operator_token(os.environ.get('TOKEN_DIRECTORY', '/data'), 'service_token')
     os.environ['EVENT_SECRET'] = operator_token(os.environ.get('TOKEN_DIRECTORY', '/data'), 'event_secret')
+    os.environ['METRICS_TOKEN'] = operator_token(os.environ.get('TOKEN_DIRECTORY', '/data'), 'metrics_token')
     module = os.environ.get('APP_FACTORY', 'docs.implementation.lab03.backend.main:create_app')
     port = int(os.environ.get('PORT', '8000'))
     if not 1 <= port <= 65535:
         raise RuntimeError('PORT must be between 1 and 65535')
-    os.execvp(sys.executable, [sys.executable, '-m', 'uvicorn', module, '--factory', '--host', '0.0.0.0', '--port', str(port)])
+    os.execvp(sys.executable, [sys.executable, '-m', 'uvicorn', module, '--factory', '--host', '0.0.0.0', '--port', str(port), '--no-access-log'])

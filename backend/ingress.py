@@ -1,3 +1,4 @@
+from backend.observability import TelemetryMiddleware, configure
 """Incoming ACL forwards only verified, bounded event metadata to its owner."""
 import hashlib
 import hmac
@@ -11,6 +12,8 @@ from backend.main import BodyLimitMiddleware
 def create_app():
     app = FastAPI(title='Support Triage event ingress')
     app.add_middleware(BodyLimitMiddleware)
+    app.add_middleware(TelemetryMiddleware)
+    configure()
 
     @app.get('/health')
     def health():

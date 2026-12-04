@@ -6,6 +6,8 @@ import time
 import tempfile
 
 import httpx
+from backend.limits.degradation import analyze as controlled_analyze
+from backend.observability import span, emit, configure
 
 log = logging.getLogger('triage.worker')
 
@@ -20,17 +22,19 @@ def step(queue, engine):
         if remaining <= 0:
             queue.finish(job)
             return True
-        base = os.environ.get('AI_BASE_URL', '').rstrip('/')
-        if base:
-            with httpx.Client(timeout=remaining, trust_env=False) as client:
-                response = client.post(base + '/internal/inference', json={'input': request, 'timeout': remaining},
-                                       headers={'Authorization': 'Bearer '+os.environ['SERVICE_TOKEN']})
-                response.raise_for_status()
-                result = response.json()
-        else:
-            result = engine.analyze(request, max_attempts=1, deadline_seconds=remaining)
+        with span('model.attempt', {'provider':job.get('inference_mode',getattr(engine,'mode','unknown')),'attempt':job['attempts']}) as traceparent:
+            base = os.environ.get('AI_BASE_URL', '').rstrip('/')
+            if base:
+                with httpx.Client(timeout=remaining, trust_env=False) as client:
+                    response = client.post(base + '/internal/inference', json={'input': request, 'timeout': remaining, 'mode': 'extractive' if job.get('inference_mode')=='extractive' else None, 'job_id':job['job_id'],'claim_id':job['claim_id']},
+                                           headers={'Authorization': 'Bearer '+os.environ['SERVICE_TOKEN'], 'traceparent':traceparent})
+                    response.raise_for_status()
+                    result = response.json()
+            else:
+                result = controlled_analyze(engine,request,job.get('inference_mode'),remaining)
+            emit('model_attempt',outcome='completed',provider=job.get('inference_mode',getattr(engine,'mode','unknown')),attempt=job['attempts'])
         # Transport failure is retryable. A validated manual-review card is final.
-        if result.get('provider') == 'llm' and result.get('raw_card') is None:
+        if result.get('provider') == 'llm' and result.get('raw_card') is None and not result.get('inference_skipped'):
             queue.finish(job)
         else:
             queue.finish(job, result)
@@ -56,6 +60,7 @@ if __name__ == '__main__':
     import threading
     from backend.bootstrap import operator_token, configure_database
     configure_database()
+    configure()
     os.environ['DEMO_OPERATOR_TOKEN'] = operator_token('/data')
     os.environ['SERVICE_TOKEN'] = operator_token('/data', 'service_token')
     from backend.main import create_app

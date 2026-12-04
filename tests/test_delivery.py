@@ -102,7 +102,7 @@ class DeliveryTests(unittest.TestCase):
             connection.commit()
             api.store_module.migrate(connection, RUNTIME/'migrations')
             api.store_module.migrate(connection, RUNTIME/'migrations')
-            self.assertEqual(connection.execute('SELECT version FROM schema_version ORDER BY version').fetchall(), [(1,),(2,),(3,)])
+            self.assertEqual(connection.execute('SELECT version FROM schema_version ORDER BY version').fetchall(), [(1,),(2,),(3,),(4,),(5,)])
             self.assertEqual(connection.execute('SELECT input_json FROM analysis_proposal').fetchone()[0], '{}')
             self.assertEqual(connection.execute('SELECT final_text FROM operator_review').fetchone()[0], 'old text')
 

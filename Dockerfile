@@ -10,5 +10,7 @@ COPY data ./data
 RUN useradd --uid 10001 --create-home appuser && mkdir /data && chown appuser /data
 USER appuser
 ENV DATABASE_PATH=/data/triage.db TRACE_PATH=/data/traces.jsonl BASELINE_MODE=extractive APP_FACTORY=backend.main:create_app
+ARG APP_REVISION=local
+ENV APP_REVISION=$APP_REVISION
 EXPOSE 8000
 CMD ["python", "backend/bootstrap.py"]

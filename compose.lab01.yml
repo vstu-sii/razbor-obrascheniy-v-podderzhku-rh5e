@@ -1,6 +1,8 @@
 services:
   api:
-    build: .
+    build:
+      context: .
+      dockerfile: Dockerfile.lab01
     ports:
       - "${PORT:-8000}:8000"
     environment:

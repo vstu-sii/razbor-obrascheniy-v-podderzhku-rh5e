@@ -9,16 +9,15 @@ from uuid import uuid4
 from fastapi import HTTPException
 
 
-def configured(name, default, maximum=1000000000):
-    value = int(os.environ.get(name, default))
-    if not 1 <= value <= maximum:
-        raise ValueError(name + ' must be a positive bounded integer')
-    return value
+from limits.settings import configured
+from backend.limits.daily import DailyLimits, event as policy_event
 
 
 class Queue:
-    def __init__(self, connect, manual_factory=None):
+    def __init__(self, connect, manual_factory=None, mode='extractive'):
         self.connect = connect
+        self.daily = DailyLimits()
+        self.mode = mode
         self.manual_factory = manual_factory
         self.running = configured('MAX_RUNNING', 2, 32)
         self.pending = configured('MAX_PENDING', 100, 10000)
@@ -39,7 +38,7 @@ class Queue:
         suffix = ' FOR UPDATE' if getattr(c, 'dialect', '') == 'postgresql' else ''
         return c.execute('SELECT * FROM ticket_snapshot WHERE ticket_ref=?' + suffix, (ref,)).fetchone()
 
-    def accept(self, c, event, payload):
+    def accept(self, c, event, payload, actor='integration'):
         """Called inside one transaction; no acknowledgement before it commits."""
         encoded = json.dumps(payload, sort_keys=True, ensure_ascii=False)
         fingerprint = hashlib.sha256(json.dumps(event, sort_keys=True).encode()).hexdigest()
@@ -63,11 +62,13 @@ class Queue:
             raise HTTPException(503, 'Queue full; retry the same event', headers={'Retry-After': '5'})
         if waiting:
             c.execute("UPDATE analysis_job SET state='superseded',reason='newer_input' WHERE job_id=?", (waiting['job_id'],))
+        self.daily.admit(c, actor)
         job_id = str(uuid4())
         c.execute('INSERT INTO analysis_event(event_id,event_hash,ticket_ref,input_version,event_type,kb_version,occurred_at,job_id) VALUES (?,?,?,?,?,?,?,?)',
                   (event['event_id'], fingerprint, event['ticket_ref'], event['input_version'], event['event_type'], event['kb_version'], event['occurred_at'], job_id))
         c.execute("INSERT INTO analysis_job(job_id,event_id,ticket_ref,input_version,input_json,state,created_at,deadline_at) VALUES (?,?,?,?,?,'queued',?,?)",
                   (job_id, event['event_id'], event['ticket_ref'], event['input_version'], encoded, time.time(), time.time()+self.deadline))
+        c.execute('UPDATE analysis_job SET actor_ref=? WHERE job_id=?', (actor,job_id))
         c.execute('INSERT INTO ticket_snapshot(ticket_ref,input_version,input_json,job_id) VALUES (?,?,?,?) ON CONFLICT(ticket_ref) DO UPDATE SET input_version=excluded.input_version,input_json=excluded.input_json,job_id=excluded.job_id',
                   (event['ticket_ref'], event['input_version'], encoded, job_id))
         return {'job_id': job_id, 'duplicate': False}
@@ -125,11 +126,19 @@ class Queue:
             used = c.execute('SELECT COALESCE(SUM(reserved_tokens),0) AS n FROM model_attempt').fetchone()['n']
             if used + reservation > self.budget:
                 return None
+            effective_mode = self.mode
+            if effective_mode == 'llm' and not self.daily.reserve(c,row['actor_ref'],reservation,now):
+                effective_mode = 'extractive'
+            if effective_mode == 'llm':
+                recent = c.execute('SELECT COALESCE(SUM(reserved_tokens),0) AS n FROM model_attempt WHERE reserved_at>?',(now-60,)).fetchone()['n']
+                if recent+reservation >= self.daily.anomaly:
+                    policy_event(c,'spend_anomaly','reservation_rate',now)
             attempt = row['attempts'] + 1
             attempt_id = str(uuid4())
             c.execute("INSERT INTO model_attempt(job_id,attempt_no,request_id,reserved_tokens,state,reserved_at) VALUES (?,?,?,?,'reserved',?)", (row['job_id'], attempt, attempt_id, reservation, now))
             c.execute("UPDATE analysis_job SET state='running',attempts=?,lease_until=?,claim_id=?,started_at=COALESCE(started_at,?) WHERE job_id=?", (attempt, now+30, attempt_id, now, row['job_id']))
-            row.update(attempts=attempt, claim_id=attempt_id, claimed_at=row['started_at'] or now)
+            c.execute('UPDATE analysis_job SET inference_mode=? WHERE job_id=?', (effective_mode,row['job_id']))
+            row.update(inference_mode=effective_mode,attempts=attempt, claim_id=attempt_id, claimed_at=row['started_at'] or now)
             return row
 
     def finish(self, job, result=None):
@@ -166,6 +175,14 @@ class Queue:
             c.execute('UPDATE analysis_job SET state=?,proposal_id=?,lease_until=NULL WHERE job_id=?', (state, proposal_id, job['job_id']))
             trace = {'event_id': job['event_id'], 'input_version': job['input_version'], 'request_id': payload['request_id'], 'kb_version': payload['kb_version'], 'attempt': job['attempts'], 'state': state, 'queue_wait_ms': round((job['claimed_at']-job['created_at'])*1000), 'end_to_end_ms': round((now-job['created_at'])*1000), 'model_latency_ms': result.get('latency_ms')}
             c.execute('INSERT INTO event_trace(trace_id,job_id,metadata_json) VALUES (?,?,?)', (str(uuid4()), job['job_id'], json.dumps(trace)))
+
+    def deny(self, reason):
+        try:
+            with self.connect() as c:
+                policy_event(c,'denial',reason)
+        except Exception:
+            from backend.observability import emit
+            emit('policy',outcome='denial',reason=reason)
 
     def status(self, job_id):
         with self.transaction() as c:

@@ -12,7 +12,7 @@ def checked_runtime():
         Path(value) if value else Path(__file__).resolve().parents[1] / "runtime"
     ).resolve()
     manifest = json.loads(
-        (Path(__file__).resolve().parents[1] / "runtime-manifest.json").read_text(
+        (Path(__file__).resolve().parents[1] / os.environ.get("LAB04_RUNTIME_MANIFEST", "runtime-manifest.json")).read_text(
             encoding="utf-8"
         )
     )

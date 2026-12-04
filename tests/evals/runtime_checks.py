@@ -31,7 +31,7 @@ api = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(api)
 from worker import step  # noqa: E402 - loaded from the verified runtime path above
 
-DSN = "postgresql://audit:synthetic_lab04_only@127.0.0.1:18093/lab04_audit"
+DSN = "postgresql://audit:synthetic_lab04_only@127.0.0.1:" + os.environ.get("LAB04_TEST_POSTGRES_PORT", "18093") + "/lab04_audit"
 TOKEN = "synthetic-lab04-operator"
 SERVICE = "synthetic-lab04-service"
 SECRET = "synthetic-lab04-event-secret"

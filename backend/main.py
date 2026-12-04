@@ -26,8 +26,12 @@ Q = ROOT
 AI = ROOT
 sys.path.insert(0, str(ROOT / 'backend/contracts'))
 sys.path.insert(0, str(ROOT / 'backend'))
+sys.path.insert(0, str(ROOT))
 from events import Queue
 from worker import run
+from guards.auth import require_token
+from backend.guards.identity import identities, authenticate
+from backend.observability import TelemetryMiddleware, prometheus, configure
 from evaluate import SCHEMA, provenance_gate, read_jsonl
 
 spec = importlib.util.spec_from_file_location('lab03_baseline', AI / 'ml/models/baseline.py')
@@ -107,7 +111,9 @@ def create_app(db_path=None, engine=None, token=None, start_worker=None):
     def connect():
         return store_module.open_store(db_path)
 
-    queue = Queue(connect, module.fallback)
+    queue = Queue(connect, module.fallback, mode=engine.mode)
+    tokens = identities(token)
+    configure()
 
     @asynccontextmanager
     async def lifespan(app):
@@ -132,14 +138,17 @@ def create_app(db_path=None, engine=None, token=None, start_worker=None):
 
     app = FastAPI(title='Support Triage LAB03 prototype', lifespan=lifespan)
     app.add_middleware(BodyLimitMiddleware)
+    app.add_middleware(TelemetryMiddleware)
     app.state.queue, app.state.engine = queue, engine
     app.state.store, app.state.migrations = store_module, HERE / "migrations"
     bearer = HTTPBearer(auto_error=False)
 
     def operator(credentials: HTTPAuthorizationCredentials | None = Depends(bearer)):
-        if not credentials or not secrets.compare_digest(credentials.credentials.encode(), token.encode()):
-            raise HTTPException(401, 'Operator authentication required')
-        return 'demo-operator'
+        try:
+            return authenticate(credentials,tokens)
+        except HTTPException:
+            queue.deny('operator_auth')
+            raise
 
     # Inference is exposed only by the service-authenticated AI process.
 
@@ -147,7 +156,46 @@ def create_app(db_path=None, engine=None, token=None, start_worker=None):
     def health():
         with connect() as connection:
             connection.execute('SELECT 1')
-        return {'status': 'ok', 'baseline_mode': engine.mode, 'architecture': 'event-queue-v1'}
+        return {'status': 'ok', 'baseline_mode': engine.mode, 'architecture': 'event-queue-v1', 'infrastructure':'lab04', 'revision':os.environ.get('RENDER_GIT_COMMIT') or os.environ.get('APP_REVISION','unknown')}
+
+    @app.get('/metrics')
+    def metrics(credentials: HTTPAuthorizationCredentials | None = Depends(bearer)):
+        from fastapi.responses import PlainTextResponse
+        import math
+        metrics_token = os.environ.get('METRICS_TOKEN', '')
+        token_file = os.environ.get('METRICS_TOKEN_FILE')
+        if token_file:
+            try:
+                metrics_token = Path(token_file).read_text(encoding='utf-8').strip()
+            except OSError:
+                raise HTTPException(503, 'Monitoring credentials unavailable') from None
+        try: require_token(credentials, metrics_token)
+        except HTTPException:
+            queue.deny('metrics_auth')
+            raise
+        with connect() as connection:
+            states = connection.execute('SELECT state,COUNT(*) AS n FROM analysis_job GROUP BY state').fetchall()
+            attempts = connection.execute('SELECT COUNT(*) AS n,COALESCE(SUM(reserved_tokens),0) AS tokens FROM model_attempt').fetchone()
+            observations = connection.execute('SELECT metadata_json FROM event_trace LIMIT 1000').fetchall()
+        waits = sorted(json.loads(row['metadata_json']).get('queue_wait_ms') for row in observations
+                       if isinstance(json.loads(row['metadata_json']).get('queue_wait_ms'), (int,float)))
+        p95 = waits[math.ceil(.95*len(waits))-1] if waits else 0
+        lines = ['# TYPE triage_queue_jobs gauge']
+        lines += ['triage_queue_jobs{state="'+row['state']+'"} '+str(row['n']) for row in states]
+        lines += ['# TYPE triage_model_attempts gauge', 'triage_model_attempts '+str(attempts['n']),
+                  '# TYPE triage_reserved_tokens gauge', 'triage_reserved_tokens '+str(attempts['tokens']),
+                  '# TYPE triage_queue_wait_p95_ms gauge', 'triage_queue_wait_p95_ms '+str(p95)]
+        with connect() as connection:
+            policies = connection.execute('SELECT event_type,reason,COUNT(*) AS n FROM security_event GROUP BY event_type,reason').fetchall()
+            recent = connection.execute('SELECT COALESCE(SUM(reserved_tokens),0) AS n FROM model_attempt WHERE reserved_at>?',(time.time()-60,)).fetchone()['n']
+            daily = connection.execute('SELECT COALESCE(SUM(reserved_tokens),0) AS n FROM daily_usage WHERE usage_day=?',(queue.daily.day(),)).fetchone()['n']
+        lines += ['# TYPE triage_policy_events_total counter']
+        for row in policies:
+            lines.append('triage_policy_events_total{event="'+row['event_type']+'",reason="'+row['reason']+'"} '+str(row['n']))
+        lines += ['triage_reserved_tokens_last_minute '+str(recent), 'triage_daily_reserved_tokens '+str(daily),
+                  'triage_anomaly_threshold '+str(queue.daily.anomaly)]
+        lines += prometheus()
+        return PlainTextResponse('\n'.join(lines)+'\n', media_type='text/plain; version=0.0.4')
 
     @app.get('/')
     def index():
@@ -155,7 +203,7 @@ def create_app(db_path=None, engine=None, token=None, start_worker=None):
 
     @app.post('/api/analyses', dependencies=[Depends(operator)])
     async def create_analysis(body: AnalyzeRequest):
-        if os.environ.get('ENABLE_LEGACY_ANALYZE') != 'true':
+        if engine.mode == 'llm' or os.environ.get('ENABLE_LEGACY_ANALYZE') != 'true':
             raise HTTPException(410, 'Use ticket events; manual inference is disabled')
         request = body.model_dump()
         digest = hashlib.sha256(json.dumps(request, sort_keys=True, ensure_ascii=False).encode()).hexdigest()
@@ -274,8 +322,19 @@ def create_app(db_path=None, engine=None, token=None, start_worker=None):
             result = queue.accept(connection, event, payload)
         return result
 
-    @app.post('/api/demo/tickets', status_code=202, dependencies=[Depends(operator)])
-    def demo_ticket(body: AnalyzeRequest):
+    def quota_denials(function):
+        from functools import wraps
+        @wraps(function)
+        def checked(*args,**kwargs):
+            try: return function(*args,**kwargs)
+            except HTTPException as error:
+                if error.status_code in (429,503): queue.deny('daily_request_limit' if error.status_code==429 else 'queue_full')
+                raise
+        return checked
+
+    @app.post('/api/demo/tickets', status_code=202)
+    @quota_denials
+    def demo_ticket(body: AnalyzeRequest, actor=Depends(operator)):
         # This is an explicit helpdesk simulator, not an operator "analyze" action.
         payload = body.model_dump()
         with queue.transaction() as connection:
@@ -289,7 +348,7 @@ def create_app(db_path=None, engine=None, token=None, start_worker=None):
             event = {'event_id': body.request_id, 'event_type': 'customer.message_received' if ticket else 'ticket.created',
                      'ticket_ref': body.ticket_ref, 'input_version': version,
                      'occurred_at': datetime.now(timezone.utc).isoformat(), 'kb_version': body.kb_version}
-            result = queue.accept(connection, event, payload)
+            result = queue.accept(connection, event, payload, actor=actor)
         return result
 
     @app.get('/api/jobs/{job_id}', dependencies=[Depends(operator)])

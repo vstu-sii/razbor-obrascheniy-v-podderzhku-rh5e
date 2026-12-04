@@ -7,7 +7,7 @@ permissions:
   contents: read
 jobs:
   runtime:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 15
     services:
       postgres:
@@ -41,10 +41,10 @@ jobs:
         shell: bash
         run: |
           npm ci
-          npx playwright install --with-deps chromium
+          google-chrome --version
           export DEMO_OPERATOR_TOKEN="$(docker compose exec -T app python -c "from backend.bootstrap import configure_database,operator_token; configure_database(); print(operator_token('/data'))")"
           echo "::add-mask::$DEMO_OPERATOR_TOKEN"
-          export AUDIT_URL=http://127.0.0.1:8000 PLAYWRIGHT_CHANNEL=chromium
+          export AUDIT_URL=http://127.0.0.1:8000 PLAYWRIGHT_CHANNEL=chrome
           npm run test:ui
       - name: Cleanup synthetic containers
         if: always()
