@@ -34,3 +34,24 @@ def grounded_reply_reason(card, request, sources):
 def tool_contract(schema):
     return {'name': 'propose_card', 'description': 'Только предложить карточку для проверки оператором',
             'parameters': schema, 'side_effects': False, 'external_actions': []}
+
+
+def execute_proposal(card, request, sources, schema, gate, *, permissions, deadline, clock=None):
+    """Pure tool dispatcher: no network/storage/account mutation capabilities.
+
+    The caller supplies an absolute monotonic deadline; both validation boundaries
+    check it. Provider HTTP timeouts are handled by the provider, not this tool.
+    """
+    import time
+    from jsonschema import Draft202012Validator
+    clock = clock or time.monotonic
+    if permissions != frozenset({'propose_card'}):
+        return False, 'tool_permission_denied'
+    if clock() >= deadline:
+        return False, 'tool_timeout'
+    if not isinstance(card, dict) or not Draft202012Validator(schema).is_valid(card):
+        return False, 'tool_invalid_arguments'
+    passed, reason = gate(card, request['request_id'], request['kb_version'], sources)
+    if clock() >= deadline:
+        return False, 'tool_timeout'
+    return passed, reason

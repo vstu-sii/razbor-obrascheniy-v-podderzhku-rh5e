@@ -38,7 +38,13 @@
     "ml/models/baseline.py": "568592d469e945ec3c99afff0857a5ca16f9ec87d321c9c1dfa86cda654fbe8f",
     "ml/prompts_v2/system-2.1.txt": "c08ad0133a37d7a108ff212796f0ec29c00a3fb02a36473d09cc2a228cae00ea",
     "ml/prompts_v2/system.txt": "5bdad2468ea2020fab9bd02d00f9f0088bb6bbcd8600b0a98052c354db9c32b9",
-    "ml/tools/propose_card.py": "6073cbabb90667bc659ad291d189c0d264b08787561ba13c7e620ef37ea33a59",
+    "ml/tools/propose_card.py": "30f5bbf309b148ee94a8c1eb9d49144a8f6560de4cc63b876f719fff8c77da19",
     "requirements.txt": "81e9dd4fc663b8a4e81a4f51439012ea2789400d35b692221f388a92d18e9d7a"
+  },
+  "integration": {
+    "base_revision_unchanged_files": "11e5400ef4d5e3b6ba098fa15e9baac766f6614c",
+    "updated_from_main": {
+      "ml/tools/propose_card.py": "6073cbabb90667bc659ad291d189c0d264b08787561ba13c7e620ef37ea33a59"
+    }
   }
 }
