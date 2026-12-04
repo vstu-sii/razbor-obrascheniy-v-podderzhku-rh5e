@@ -1,8 +1,9 @@
-node_modules/
 .env
 .env.*
 !.env.example
+node_modules/
 **/__pycache__/
+**/validation-output/
 validation-output/
 ../../Downloads/SIIIIIIISKI/SIIIIIIISKI/SIIIIIIISKI/.env
 __pycache__/
