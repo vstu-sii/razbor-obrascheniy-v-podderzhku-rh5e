@@ -1,0 +1,20 @@
+{
+  "tag": "final-lab7-20261201-r2",
+  "commit": "2240d94d14f9c2091c7adea5f93aa0417f9582ab",
+  "review_scope": "Application, product requirements, LAB01-06 implementation and runtime checks",
+  "excluded": "Their LAB07 review of our project is not the subject of this review.",
+  "files": {
+    "README.md": "cd842956101d6517f92d7a1ec2de5ad8c406d479a2ef40921c7ba1895a98d303",
+    "backend/routers/ai.py": "036f3e338397ebaa0c75f54f400ff16c7ad90db0afdecb00450f4468b0bd6875",
+    "backend/quality_guards.py": "66ad0b5de812228cb071716184d6da7a8a143285901e5c1efb0f38778756af11",
+    "bot/model.py": "c773e5160e0aae1f74ed417f23595393bf3b0310c1dc8e07b0b82895be0fdc93",
+    "bot/app.py": "053e3d4e73316cd35d81a291f74b9e1d0014a06eb441e44dec98bbf7a37e1b82",
+    "bot/storage.py": "4542cc4021778d77f9025b8580458144fe7c7400d1a3b9e1f90ffc560ef1ba01",
+    "compose.yml": "550a4228ab249ccdc23d1c93f9220f8cfbea9e07bcfa4520bc595f6d5831e8ea",
+    "Dockerfile": "7f04209bf26763c2c6c561a97f3d35392ff8bac7c731e9e7a32537bfb38278fe",
+    "tests/evals/run_full_suite.py": "0babd841de2585229611af21e5acd8adcaedc01780eb4241048946857436c8e8",
+    "tests/security/run_attacks.py": "d67ca8a1a55a49f6cd6db0b84b5e5246c68ddfae675cbde8e9ec7a7de8d253f5",
+    ".github/workflows/quality-gates.yml": "2d671b022f0d7c06276367513fdc12dbc94c0d508e85558a3d654e8a363b78d7",
+    ".github/workflows/lab7-reproducibility.yml": "ca42648fcff9e096b8ff0a071dd15bcd09d7fd2106a1b5491991c3a57f06f79a"
+  }
+}
