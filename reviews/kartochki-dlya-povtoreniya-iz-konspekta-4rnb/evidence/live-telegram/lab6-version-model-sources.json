@@ -1,0 +1,25 @@
+{
+  "checked_date": "2026-12-05",
+  "lab6_historical_demo": {
+    "date": "2026-10-30",
+    "tag": "v0.5.10-demo-candidate",
+    "runtime_commit": "a60eee706ad17238c11e0c79f53f026fd68bdf81",
+    "observed_model": "gemini-3.5-flash-lite",
+    "sources": [
+      "https://github.com/vstu-sii/kartochki-dlya-povtoreniya-iz-konspekta-4rnb/blob/8e3076e2b2def2d28bb5f3fa3c4030a7b3d49ee6/docs/demo-run.md",
+      "https://github.com/vstu-sii/kartochki-dlya-povtoreniya-iz-konspekta-4rnb/blob/8e3076e2b2def2d28bb5f3fa3c4030a7b3d49ee6/artifacts/demo/lab6-ai-demo-v0.5.10.json",
+      "https://github.com/vstu-sii/kartochki-dlya-povtoreniya-iz-konspekta-4rnb/blob/4ab23ddc8b7cdb7ea0375329e9b794c12973f489/docs/demo/release-freeze.md"
+    ]
+  },
+  "later_documented_production": {
+    "date": "2026-11-01",
+    "runtime_commit": "937e9cd316acd18ce5f925f913e6ae6944d40c16",
+    "adapter": "aiogram",
+    "source": "https://github.com/vstu-sii/kartochki-dlya-povtoreniya-iz-konspekta-4rnb/blob/2240d94d14f9c2091c7adea5f93aa0417f9582ab/docs/aiogram-migration.md"
+  },
+  "december_redteam_binding": {
+    "deployment_commit": null,
+    "actual_model": null,
+    "reason": "October demo and November migration evidence do not identify the deployment or selected fallback model for December Telegram requests. Current public health request timed out after 25 seconds."
+  }
+}

@@ -1,0 +1,9 @@
+..........................                                               [100%]
+============================== warnings summary ===============================
+tests/aiogram/test_observability.py::test_real_http_metrics_and_otlp_export
+  <DEVELOPMENT>\docs\roles\quality-safety\tasks\lab07-q-021-peer-review\.local\peer-run\tests\aiogram\test_observability.py:66: NotAppKeyWarning: It is recommended to use web.AppKey instances for keys.
+  https://docs.aiohttp.org/en/stable/web_advanced.html#application-s-config
+    server['metrics_token']='test-metrics-token'
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+26 passed, 1 warning in 48.96s

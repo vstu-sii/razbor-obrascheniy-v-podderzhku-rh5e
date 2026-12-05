@@ -1,0 +1,23 @@
+{
+  "dataset_size": 132,
+  "executed_unique": 132,
+  "missing_ids": [],
+  "review": {
+    "correct": 42,
+    "n": 42,
+    "rate": 1.0
+  },
+  "generation_schema": {
+    "passed": 53,
+    "n": 53
+  },
+  "generation_grounding": {
+    "passed": 53,
+    "n": 53
+  },
+  "application": {
+    "passed": 37,
+    "n": 37
+  },
+  "scope": "New offline execution, not new live Gemini answers"
+}

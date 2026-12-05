@@ -1,0 +1,46 @@
+{
+  "run_at": "2026-12-01T19:34:24.370778+00:00",
+  "dataset": "frozen Lab2+Lab3 review cases",
+  "review_case_count": 42,
+  "ablation": {
+    "full_semantic_rules": {
+      "agreement": 1.0,
+      "delta_vs_full_pp": 0.0
+    },
+    "without_phrase_aliases": {
+      "agreement": 0.9524,
+      "delta_vs_full_pp": -4.76
+    },
+    "without_stemming": {
+      "agreement": 0.9524,
+      "delta_vs_full_pp": -4.76
+    },
+    "without_source_precision": {
+      "agreement": 0.9762,
+      "delta_vs_full_pp": -2.38
+    },
+    "without_contradiction_guard": {
+      "agreement": 0.9524,
+      "delta_vs_full_pp": -4.76
+    },
+    "raw_lexical_overlap": {
+      "agreement": 0.6905,
+      "delta_vs_full_pp": -30.95
+    }
+  },
+  "prompt_provider_evidence": {
+    "provider": "google-gemini-api",
+    "model": "gemini-3.5-flash-lite",
+    "prompt_a": {
+      "prompt": "v1",
+      "agreement": 0.95,
+      "tokens": 3843
+    },
+    "prompt_b": {
+      "prompt": "v2",
+      "agreement": 1.0,
+      "tokens": 6380
+    },
+    "decision": "B"
+  }
+}

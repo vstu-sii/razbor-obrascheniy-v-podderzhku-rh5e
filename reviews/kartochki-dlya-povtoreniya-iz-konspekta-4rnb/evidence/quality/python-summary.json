@@ -1,0 +1,74 @@
+{
+  "reviewed_repository": "https://github.com/vstu-sii/kartochki-dlya-povtoreniya-iz-konspekta-4rnb",
+  "tag": "final-lab7-20261201-r2",
+  "commit": "2240d94d14f9c2091c7adea5f93aa0417f9582ab",
+  "tag_verified": true,
+  "initial_tracked_tree_clean": true,
+  "checked_at": "2026-12-01T19:34:51.521503+00:00",
+  "python": "3.11.16",
+  "os": "Windows",
+  "provider": "deterministic",
+  "external_model_calls": 0,
+  "new_live_golden": false,
+  "checks": [
+    {
+      "suite": "unittest",
+      "command": [
+        "python",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-p",
+        "test_*.py"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 126.39,
+      "log": "unittest.log"
+    },
+    {
+      "suite": "aiogram",
+      "command": [
+        "python",
+        "-m",
+        "pytest",
+        "tests/aiogram",
+        "-q",
+        "-o",
+        "asyncio_mode=auto",
+        "-o",
+        "asyncio_default_fixture_loop_scope=function"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 56.782,
+      "log": "aiogram.log"
+    },
+    {
+      "suite": "legacy-full-suite",
+      "command": [
+        "python",
+        "tests/evals/run_full_suite.py"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 150.109,
+      "log": "legacy-full-suite.log"
+    },
+    {
+      "suite": "ablation",
+      "command": [
+        "python",
+        "-m",
+        "ml.experiments.run_ablation"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 4.453,
+      "log": "ablation.log"
+    }
+  ],
+  "limitations": [
+    "No production attacks without written authorization.",
+    "No live Gemini/Telegram credentials were used.",
+    "This measures archived Web/API baseline and mocked aiogram tests."
+  ]
+}
