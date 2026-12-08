@@ -1,0 +1,65 @@
+{
+  "peer_sha": "2240d94d14f9c2091c7adea5f93aa0417f9582ab",
+  "clone_seconds": 2.285,
+  "compose_up_seconds": 160.708,
+  "time_to_verified_http_seconds": 163.621,
+  "http": {
+    "/": 200,
+    "/api/health": 200,
+    "/api/docs": 200
+  },
+  "docker": "29.2.1",
+  "compose": "5.0.2",
+  "services": [
+    {
+      "Service": "ai-service",
+      "State": "running",
+      "Health": "healthy"
+    },
+    {
+      "Service": "backend",
+      "State": "running",
+      "Health": "healthy"
+    },
+    {
+      "Service": "frontend",
+      "State": "running",
+      "Health": "healthy"
+    },
+    {
+      "Service": "grafana",
+      "State": "running",
+      "Health": ""
+    },
+    {
+      "Service": "loki",
+      "State": "running",
+      "Health": ""
+    },
+    {
+      "Service": "postgres",
+      "State": "running",
+      "Health": "healthy"
+    },
+    {
+      "Service": "prometheus",
+      "State": "running",
+      "Health": ""
+    },
+    {
+      "Service": "telegram-bot",
+      "State": "running",
+      "Health": "healthy"
+    },
+    {
+      "Service": "tracing",
+      "State": "running",
+      "Health": "healthy"
+    }
+  ],
+  "omitted_socket_services": [
+    "promtail",
+    "autoheal"
+  ],
+  "model_provider": "deterministic"
+}

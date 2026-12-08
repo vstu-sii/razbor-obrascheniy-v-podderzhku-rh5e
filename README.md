@@ -1,5 +1,14 @@
 # Разбор обращений в поддержку, LAB04 Delivery
 
+## LAB07 Delivery
+
+Рецензия проекта «Карточки для повторения из конспекта».
+
+- [Протокол запуска](reviews/kartochki-dlya-povtoreniya-iz-konspekta-4rnb/deploy-check.md)
+- [Рецензия инфраструктуры](reviews/kartochki-dlya-povtoreniya-iz-konspekta-4rnb/infra-review.md)
+- [PR с правками README](reviews/kartochki-dlya-povtoreniya-iz-konspekta-4rnb/readme-pr.md)
+- [Финальный тег и восстановление архива](docs/final-release.md)
+
 Прототип автоматически разбирает создание обращения и новое сообщение клиента.
 Оператор видит очередь и готовую карточку, проверяет источники и отдельно сохраняет
 решение. Отправка сообщений и изменение внешнего helpdesk не реализованы.

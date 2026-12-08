@@ -1,0 +1,17 @@
+{
+  "tested_archive_source": "9876263492d8324dc6fa2cff558628f2159641a5",
+  "archive_sha256": "67e5a57081a2226a67a5af693c09af3a2cb1929793e73d4b3fa3ebf16a46d419",
+  "runtime_revision": "709d4361e391e7c0653b2e6d1e560357b2a30880",
+  "mode": "cascade",
+  "health_http": 200,
+  "ui_http": 200,
+  "protected_http": 401,
+  "local_operator_http": 200,
+  "elapsed_seconds": 19.813,
+  "docker": "29.2.1",
+  "compose": "5.0.2",
+  "postgres_image_digests": [
+    "postgres@sha256:721873c34ceb9f8d8fc265984940dc982404c105f19ad51be9fdc5970a6080ea"
+  ],
+  "live_provider_calls": 0
+}
