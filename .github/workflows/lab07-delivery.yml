@@ -1,0 +1,36 @@
+name: LAB07 Delivery archive
+on:
+  pull_request:
+    paths:
+      - "lab07-delivery/**"
+      - ".github/workflows/lab07-delivery.yml"
+  push:
+    tags: [final]
+permissions:
+  contents: read
+jobs:
+  archive-smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: lab07-delivery
+    env:
+      APP_REVISION: 709d4361e391e7c0653b2e6d1e560357b2a30880
+      TRIAGE_IMAGE: support-triage:lab7-archive-ci
+      PORT: "18845"
+      INGRESS_PORT: "18846"
+      CASCADE_LIVE_ENABLED: "false"
+      SOL_LIVE_ENABLED: "false"
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - run: python3 verify-inputs.py
+      - name: Build and verify the archived service
+        run: |
+          docker compose -p lab7-archive -f compose.yml -f compose.cascade.yml up -d --build --wait
+          curl --fail --silent --show-error http://127.0.0.1:18845/health |
+            python3 -c 'import json, os, sys; data = json.load(sys.stdin); assert (data["status"], data["baseline_mode"], data["revision"]) == ("ok", "cascade", os.environ["APP_REVISION"])'
+          curl --fail --silent --show-error -o /dev/null http://127.0.0.1:18845/
+      - name: Stop the disposable stack
+        if: always()
+        run: docker compose -p lab7-archive -f compose.yml -f compose.cascade.yml down -v
