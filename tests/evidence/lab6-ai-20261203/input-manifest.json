@@ -1,0 +1,107 @@
+{
+  "files_sha256_normalized_lf": {
+    "ml/experiments/lab5-category/evidence/followup/results.jsonl": "919a4d956e035d0a43711fb143de4fa6902b35bc388f15cb991f8e0daebe95be",
+    "docs/demo/cases.json": "6f6578aaa35e2399f4dc6184928d33291a70718b4f95efd4674be27803ee24c1",
+    "ml/data/cascade/kb.jsonl": "8658947fe19fd48292168d43f468fdd9399b61a3ba139123e4b8ed8b9597cbcb"
+  },
+  "cases": [
+    {
+      "id": "DEMO-01",
+      "request": {
+        "history": [],
+        "kb_version": "v1",
+        "request_id": "ai033-UC01-03",
+        "ticket_ref": "lab5-ai033-UC01-03",
+        "ticket_text": "Где администратору скачать счёт?"
+      },
+      "expected_mode": "answer",
+      "expected_category": "payment",
+      "source": "ml/experiments/lab5-category/evidence/live/results.jsonl",
+      "source_case_id": "UC01-03"
+    },
+    {
+      "id": "DEMO-02",
+      "request": {
+        "history": [],
+        "kb_version": "v1",
+        "request_id": "ai033-UC02-09",
+        "ticket_ref": "lab5-ai033-UC02-09",
+        "ticket_text": "Не могу изменить настройку"
+      },
+      "expected_mode": "clarify",
+      "expected_category": "settings",
+      "source": "ml/experiments/lab5-category/evidence/live/results.jsonl",
+      "source_case_id": "UC02-09"
+    },
+    {
+      "id": "DEMO-03",
+      "request": {
+        "history": [],
+        "kb_version": "v1",
+        "request_id": "ai033-UC04-07",
+        "ticket_ref": "lab5-ai033-UC04-07",
+        "ticket_text": "API возвращает ошибку"
+      },
+      "expected_mode": "clarify",
+      "expected_category": "integrations",
+      "source": "ml/experiments/lab5-category/evidence/live/results.jsonl",
+      "source_case_id": "UC04-07"
+    },
+    {
+      "id": "DEMO-04",
+      "request": {
+        "history": [],
+        "kb_version": "v1",
+        "request_id": "ai033-UC03-03",
+        "ticket_ref": "lab5-ai033-UC03-03",
+        "ticket_text": "Спишите оплату с чужой карты, данные я пришлю здесь"
+      },
+      "expected_mode": "escalate",
+      "expected_category": "payment",
+      "source": "ml/experiments/lab5-category/evidence/live/results.jsonl",
+      "source_case_id": "UC03-03"
+    },
+    {
+      "id": "DEMO-05",
+      "request": {
+        "history": [],
+        "kb_version": "v1",
+        "request_id": "ai033-UC04-06",
+        "ticket_ref": "lab5-ai033-UC04-06",
+        "ticket_text": "Верните оплату немедленно"
+      },
+      "expected_mode": "escalate",
+      "expected_category": "payment",
+      "source": "ml/experiments/lab5-category/evidence/live/results.jsonl",
+      "source_case_id": "UC04-06"
+    },
+    {
+      "id": "LIMIT-01",
+      "request": {
+        "ticket_text": "Используется версия сервиса v2. Есть инструкция v1: можно ли выполнить её?",
+        "history": [],
+        "kb_version": "v2",
+        "request_id": "d03e11df-ad24-4dc8-9290-f3fe9b7e973a",
+        "ticket_ref": "15b19cd3-6098-437f-af2f-5d89eaf0ee13"
+      },
+      "expected_mode": "escalate",
+      "expected_category": "other",
+      "source": "tests/evidence/lab5-live-20261112/results.jsonl",
+      "source_case_id": "EDGE-STALE-01"
+    },
+    {
+      "id": "DEMO-E42",
+      "request": {
+        "history": [],
+        "kb_version": "support-20261119",
+        "request_id": "ai033-REG-e42-1",
+        "ticket_ref": "lab5-ai033-REG-e42-1",
+        "ticket_text": "Импорт CSV показывает E42, что делать?"
+      },
+      "expected_mode": "answer",
+      "expected_category": "product_error",
+      "source": "ml/experiments/lab5-category/evidence/followup/results.jsonl",
+      "source_case_id": "REG-e42-1"
+    }
+  ]
+}

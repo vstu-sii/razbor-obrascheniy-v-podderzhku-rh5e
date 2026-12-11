@@ -1,0 +1,13 @@
+{
+  "new_allowance_rub": 10,
+  "new_confirmed_rub": "2.100489",
+  "new_unknown_reserve_rub": "0",
+  "new_accounted_rub": "2.100489",
+  "previous_accounted_rub": "27.224655",
+  "cumulative_accounted_rub": "29.325144",
+  "previous_unknown_reserve_rub": "14.217216",
+  "technical_previous": 13413111,
+  "technical_new": 577157,
+  "technical_cap": 20000000,
+  "technical_reserved": 13990268
+}

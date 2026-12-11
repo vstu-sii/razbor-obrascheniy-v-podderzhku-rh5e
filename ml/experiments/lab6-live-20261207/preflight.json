@@ -1,0 +1,21 @@
+{
+  "checked_utc": "2026-12-07T19:25:33.248648+00:00",
+  "generation_calls": 0,
+  "checks": [
+    {
+      "service": "mistral",
+      "http_status": 200,
+      "passed": true
+    },
+    {
+      "service": "sol",
+      "http_status": 200,
+      "passed": true
+    },
+    {
+      "service": "langfuse",
+      "http_status": 200,
+      "passed": true
+    }
+  ]
+}

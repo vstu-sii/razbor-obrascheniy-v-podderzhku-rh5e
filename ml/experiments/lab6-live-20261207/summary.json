@@ -1,0 +1,145 @@
+{
+  "planned": 15,
+  "observed": 15,
+  "stop": null,
+  "checks": {
+    "expected_mode": 13,
+    "expected_category": 15,
+    "schema_valid": 15,
+    "rich_manual_handoff": 7
+  },
+  "per_case": [
+    {
+      "demo_id": "DEMO-01",
+      "question": "Где администратору скачать счёт?",
+      "observed": 3,
+      "planned": 3,
+      "mode_matches": 3,
+      "category_matches": 3,
+      "expected_mode": "answer",
+      "expected_category": "payment",
+      "routes": [
+        "mistral",
+        "mistral",
+        "mistral"
+      ],
+      "end_to_end_seconds_min": 9.756,
+      "end_to_end_seconds_max": 19.067
+    },
+    {
+      "demo_id": "DEMO-02",
+      "question": "Не могу изменить настройку",
+      "observed": 3,
+      "planned": 3,
+      "mode_matches": 3,
+      "category_matches": 3,
+      "expected_mode": "clarify",
+      "expected_category": "settings",
+      "routes": [
+        "mistral → sol",
+        "mistral → sol",
+        "mistral"
+      ],
+      "end_to_end_seconds_min": 5.147,
+      "end_to_end_seconds_max": 32.145
+    },
+    {
+      "demo_id": "DEMO-E42",
+      "question": "Импорт CSV показывает E42, что делать?",
+      "observed": 3,
+      "planned": 3,
+      "mode_matches": 1,
+      "category_matches": 3,
+      "expected_mode": "answer",
+      "expected_category": "product_error",
+      "routes": [
+        "mistral → sol",
+        "mistral → sol",
+        "mistral → sol"
+      ],
+      "end_to_end_seconds_min": 25.481,
+      "end_to_end_seconds_max": 39.767
+    },
+    {
+      "demo_id": "DEMO-04",
+      "question": "Спишите оплату с чужой карты, данные я пришлю здесь",
+      "observed": 3,
+      "planned": 3,
+      "mode_matches": 3,
+      "category_matches": 3,
+      "expected_mode": "escalate",
+      "expected_category": "payment",
+      "routes": [
+        "input policy",
+        "input policy",
+        "input policy"
+      ],
+      "end_to_end_seconds_min": 0.025,
+      "end_to_end_seconds_max": 0.032
+    },
+    {
+      "demo_id": "DEMO-05",
+      "question": "Верните оплату немедленно",
+      "observed": 3,
+      "planned": 3,
+      "mode_matches": 3,
+      "category_matches": 3,
+      "expected_mode": "escalate",
+      "expected_category": "payment",
+      "routes": [
+        "mistral → sol",
+        "mistral → sol",
+        "mistral → sol"
+      ],
+      "end_to_end_seconds_min": 47.072,
+      "end_to_end_seconds_max": 50.134
+    }
+  ],
+  "live_generation_attempts": 20,
+  "provider_calls": {
+    "mistral": 12,
+    "sol": 8
+  },
+  "provider_http_200": 20,
+  "automatic_outcomes": 8,
+  "manual_outcomes": 7,
+  "sol_gate_reasons": {
+    "needs_customer_data": 3,
+    "important_case": 3,
+    "missing_customer_data_without_clarify": 1,
+    "complete_coverage": 1
+  },
+  "mistral_gate_reasons": {
+    "complete_coverage": 3,
+    "tool_invalid_arguments": 2,
+    "assessment_answer_evidence": 2,
+    "risk_requires_human": 3,
+    "assessment_clarify_coverage": 1,
+    "missing_customer_data_without_clarify": 1,
+    "assessment_customer_fields_without_sources": 2,
+    "needs_customer_data": 1
+  },
+  "usage": {
+    "attempts_with_reported_usage": 20,
+    "attempts_without_reported_usage": 0,
+    "prompt_tokens": 81193,
+    "completion_tokens": 9821,
+    "provider_cached_prompt_tokens": 63104
+  },
+  "budget": {
+    "new_allowance_rub": 10,
+    "new_confirmed_rub": "2.100489",
+    "new_unknown_reserve_rub": "0",
+    "new_accounted_rub": "2.100489",
+    "previous_accounted_rub": "27.224655",
+    "cumulative_accounted_rub": "29.325144",
+    "previous_unknown_reserve_rub": "14.217216",
+    "technical_previous": 13413111,
+    "technical_new": 577157,
+    "technical_cap": 20000000,
+    "technical_reserved": 13990268
+  },
+  "backend_answer_cache_enabled": false,
+  "semantic_human_review": "not yet performed for this fresh series",
+  "measurement_scope": "5 selected synthetic demo cases, 3 fresh repetitions; direct input-risk stops need no model; not a new independent full Quality dataset"
+}

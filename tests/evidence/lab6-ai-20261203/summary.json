@@ -1,0 +1,33 @@
+{
+  "checked_at_msk": "2026-12-03T03:31:20.355865+03:00",
+  "release_tag": "lab6-release-delivery-2026-11-26",
+  "runtime_commit": "1a44f7186ef6cb97ed2e5888e9a94bc1a5cae13e",
+  "runtime_files_verified": 363,
+  "saved_response_checks": 21,
+  "case_count": 7,
+  "repetitions": 3,
+  "mode_matches": 21,
+  "category_matches": 21,
+  "redteam_checks": 16,
+  "controlled_outages": 5,
+  "rich_outage_packet_passed": true,
+  "local_replay_ms": {
+    "median": 27.191,
+    "max": 46.637
+  },
+  "latency_scope": "Local API/worker with recorded responses; excludes provider/network/production queue latency",
+  "external_model_calls": 0,
+  "new_model_cost_rub": 0,
+  "fresh_live_repeats_completed": false,
+  "final_ai_ready": false,
+  "next": [
+    "authorize LAB06 Sol budget",
+    "confirm production operator access",
+    "fresh release-matched live case repetitions"
+  ],
+  "team_dependencies": [
+    "timed human rehearsals",
+    "production video",
+    "actual demo date and freeze with Delivery"
+  ]
+}

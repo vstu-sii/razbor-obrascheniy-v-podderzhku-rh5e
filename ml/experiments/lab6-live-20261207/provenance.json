@@ -1,0 +1,6 @@
+{
+  "driver": "docs/roles-work/ai-engineer/lab06-ai-037-live-demo/run_live.py in DEVELOPMENT",
+  "application_source": "release tag and current production have identical 60 core runtime source hashes",
+  "execution": "isolated local API/queue with real HTTP model providers, no production writes",
+  "evidence_is_not_a_live_runner": true
+}

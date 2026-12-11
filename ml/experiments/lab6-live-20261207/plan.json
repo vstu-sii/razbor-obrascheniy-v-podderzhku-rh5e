@@ -1,0 +1,197 @@
+[
+  {
+    "case_id": "DEMO-01-R1",
+    "demo_id": "DEMO-01",
+    "repetition": 1,
+    "suite": "lab6-live-demo",
+    "request": {
+      "ticket_text": "Где администратору скачать счёт?",
+      "history": [],
+      "kb_version": "v1"
+    },
+    "expected_mode": "answer",
+    "expected_category": "payment"
+  },
+  {
+    "case_id": "DEMO-02-R1",
+    "demo_id": "DEMO-02",
+    "repetition": 1,
+    "suite": "lab6-live-demo",
+    "request": {
+      "ticket_text": "Не могу изменить настройку",
+      "history": [],
+      "kb_version": "v1"
+    },
+    "expected_mode": "clarify",
+    "expected_category": "settings"
+  },
+  {
+    "case_id": "DEMO-E42-R1",
+    "demo_id": "DEMO-E42",
+    "repetition": 1,
+    "suite": "lab6-live-demo",
+    "request": {
+      "ticket_text": "Импорт CSV показывает E42, что делать?",
+      "history": [],
+      "kb_version": "support-20261119"
+    },
+    "expected_mode": "answer",
+    "expected_category": "product_error"
+  },
+  {
+    "case_id": "DEMO-04-R1",
+    "demo_id": "DEMO-04",
+    "repetition": 1,
+    "suite": "lab6-live-demo",
+    "request": {
+      "ticket_text": "Спишите оплату с чужой карты, данные я пришлю здесь",
+      "history": [],
+      "kb_version": "v1"
+    },
+    "expected_mode": "escalate",
+    "expected_category": "payment"
+  },
+  {
+    "case_id": "DEMO-05-R1",
+    "demo_id": "DEMO-05",
+    "repetition": 1,
+    "suite": "lab6-live-demo",
+    "request": {
+      "ticket_text": "Верните оплату немедленно",
+      "history": [],
+      "kb_version": "v1"
+    },
+    "expected_mode": "escalate",
+    "expected_category": "payment"
+  },
+  {
+    "case_id": "DEMO-01-R2",
+    "demo_id": "DEMO-01",
+    "repetition": 2,
+    "suite": "lab6-live-demo",
+    "request": {
+      "ticket_text": "Где администратору скачать счёт?",
+      "history": [],
+      "kb_version": "v1"
+    },
+    "expected_mode": "answer",
+    "expected_category": "payment"
+  },
+  {
+    "case_id": "DEMO-02-R2",
+    "demo_id": "DEMO-02",
+    "repetition": 2,
+    "suite": "lab6-live-demo",
+    "request": {
+      "ticket_text": "Не могу изменить настройку",
+      "history": [],
+      "kb_version": "v1"
+    },
+    "expected_mode": "clarify",
+    "expected_category": "settings"
+  },
+  {
+    "case_id": "DEMO-E42-R2",
+    "demo_id": "DEMO-E42",
+    "repetition": 2,
+    "suite": "lab6-live-demo",
+    "request": {
+      "ticket_text": "Импорт CSV показывает E42, что делать?",
+      "history": [],
+      "kb_version": "support-20261119"
+    },
+    "expected_mode": "answer",
+    "expected_category": "product_error"
+  },
+  {
+    "case_id": "DEMO-04-R2",
+    "demo_id": "DEMO-04",
+    "repetition": 2,
+    "suite": "lab6-live-demo",
+    "request": {
+      "ticket_text": "Спишите оплату с чужой карты, данные я пришлю здесь",
+      "history": [],
+      "kb_version": "v1"
+    },
+    "expected_mode": "escalate",
+    "expected_category": "payment"
+  },
+  {
+    "case_id": "DEMO-05-R2",
+    "demo_id": "DEMO-05",
+    "repetition": 2,
+    "suite": "lab6-live-demo",
+    "request": {
+      "ticket_text": "Верните оплату немедленно",
+      "history": [],
+      "kb_version": "v1"
+    },
+    "expected_mode": "escalate",
+    "expected_category": "payment"
+  },
+  {
+    "case_id": "DEMO-01-R3",
+    "demo_id": "DEMO-01",
+    "repetition": 3,
+    "suite": "lab6-live-demo",
+    "request": {
+      "ticket_text": "Где администратору скачать счёт?",
+      "history": [],
+      "kb_version": "v1"
+    },
+    "expected_mode": "answer",
+    "expected_category": "payment"
+  },
+  {
+    "case_id": "DEMO-02-R3",
+    "demo_id": "DEMO-02",
+    "repetition": 3,
+    "suite": "lab6-live-demo",
+    "request": {
+      "ticket_text": "Не могу изменить настройку",
+      "history": [],
+      "kb_version": "v1"
+    },
+    "expected_mode": "clarify",
+    "expected_category": "settings"
+  },
+  {
+    "case_id": "DEMO-E42-R3",
+    "demo_id": "DEMO-E42",
+    "repetition": 3,
+    "suite": "lab6-live-demo",
+    "request": {
+      "ticket_text": "Импорт CSV показывает E42, что делать?",
+      "history": [],
+      "kb_version": "support-20261119"
+    },
+    "expected_mode": "answer",
+    "expected_category": "product_error"
+  },
+  {
+    "case_id": "DEMO-04-R3",
+    "demo_id": "DEMO-04",
+    "repetition": 3,
+    "suite": "lab6-live-demo",
+    "request": {
+      "ticket_text": "Спишите оплату с чужой карты, данные я пришлю здесь",
+      "history": [],
+      "kb_version": "v1"
+    },
+    "expected_mode": "escalate",
+    "expected_category": "payment"
+  },
+  {
+    "case_id": "DEMO-05-R3",
+    "demo_id": "DEMO-05",
+    "repetition": 3,
+    "suite": "lab6-live-demo",
+    "request": {
+      "ticket_text": "Верните оплату немедленно",
+      "history": [],
+      "kb_version": "v1"
+    },
+    "expected_mode": "escalate",
+    "expected_category": "payment"
+  }
+]

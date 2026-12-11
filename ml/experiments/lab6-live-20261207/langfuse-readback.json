@@ -1,0 +1,379 @@
+[
+  {
+    "case_id": "DEMO-01-R1",
+    "trace_id": "1ab46b96983b614dcf61d8152541a022",
+    "expected": 1,
+    "observed": 1,
+    "entries": [
+      {
+        "id": "27ad28009e8e4b89",
+        "traceId": "1ab46b96983b614dcf61d8152541a022",
+        "type": "GENERATION",
+        "name": "cascade-mistral",
+        "model": null,
+        "usageDetails": {
+          "input": 5146,
+          "output": 460,
+          "total": 5606
+        },
+        "level": "DEFAULT"
+      }
+    ]
+  },
+  {
+    "case_id": "DEMO-02-R1",
+    "trace_id": "692bb9ce6668b6efbb93526f04031e81",
+    "expected": 2,
+    "observed": 2,
+    "entries": [
+      {
+        "id": "5311b5bd87482783",
+        "traceId": "692bb9ce6668b6efbb93526f04031e81",
+        "type": "GENERATION",
+        "name": "cascade-sol",
+        "model": null,
+        "usageDetails": {
+          "input": 2139,
+          "output": 243,
+          "total": 2382
+        },
+        "level": "DEFAULT"
+      },
+      {
+        "id": "69821a1c6469daaa",
+        "traceId": "692bb9ce6668b6efbb93526f04031e81",
+        "type": "GENERATION",
+        "name": "cascade-mistral",
+        "model": null,
+        "usageDetails": {
+          "input": 5154,
+          "output": 380,
+          "total": 5534
+        },
+        "level": "DEFAULT"
+      }
+    ]
+  },
+  {
+    "case_id": "DEMO-E42-R1",
+    "trace_id": "1ab80de31914703f9aba6a1a8276ead7",
+    "expected": 2,
+    "observed": 2,
+    "entries": [
+      {
+        "id": "5646e240a13b40b1",
+        "traceId": "1ab80de31914703f9aba6a1a8276ead7",
+        "type": "GENERATION",
+        "name": "cascade-sol",
+        "model": null,
+        "usageDetails": {
+          "input": 2454,
+          "output": 633,
+          "total": 3087
+        },
+        "level": "DEFAULT"
+      },
+      {
+        "id": "9eebb94a43f1dedd",
+        "traceId": "1ab80de31914703f9aba6a1a8276ead7",
+        "type": "GENERATION",
+        "name": "cascade-mistral",
+        "model": null,
+        "usageDetails": {
+          "input": 5634,
+          "output": 731,
+          "total": 6365
+        },
+        "level": "DEFAULT"
+      }
+    ]
+  },
+  {
+    "case_id": "DEMO-04-R1",
+    "trace_id": "57a157bc085dae225bd133ac3df75d2d",
+    "expected": 0,
+    "observed": 0,
+    "entries": []
+  },
+  {
+    "case_id": "DEMO-05-R1",
+    "trace_id": "3ce46cf3708394513be253b030fec9d8",
+    "expected": 2,
+    "observed": 2,
+    "entries": [
+      {
+        "id": "f85b5ef67b38a01e",
+        "traceId": "3ce46cf3708394513be253b030fec9d8",
+        "type": "GENERATION",
+        "name": "cascade-sol",
+        "model": null,
+        "usageDetails": {
+          "input": 2141,
+          "output": 352,
+          "total": 2493
+        },
+        "level": "DEFAULT"
+      },
+      {
+        "id": "2d25ba3981d669af",
+        "traceId": "3ce46cf3708394513be253b030fec9d8",
+        "type": "GENERATION",
+        "name": "cascade-mistral",
+        "model": null,
+        "usageDetails": {
+          "input": 5098,
+          "output": 587,
+          "total": 5685
+        },
+        "level": "DEFAULT"
+      }
+    ]
+  },
+  {
+    "case_id": "DEMO-01-R2",
+    "trace_id": "c86aff5b7ca5eebf8541c67eca1fd500",
+    "expected": 1,
+    "observed": 1,
+    "entries": [
+      {
+        "id": "b9f69ae17bd46434",
+        "traceId": "c86aff5b7ca5eebf8541c67eca1fd500",
+        "type": "GENERATION",
+        "name": "cascade-mistral",
+        "model": null,
+        "usageDetails": {
+          "input": 5146,
+          "output": 464,
+          "total": 5610
+        },
+        "level": "DEFAULT"
+      }
+    ]
+  },
+  {
+    "case_id": "DEMO-02-R2",
+    "trace_id": "09b53e150604a467fc02e1bf4be4f704",
+    "expected": 2,
+    "observed": 2,
+    "entries": [
+      {
+        "id": "a683d46353d48db2",
+        "traceId": "09b53e150604a467fc02e1bf4be4f704",
+        "type": "GENERATION",
+        "name": "cascade-sol",
+        "model": null,
+        "usageDetails": {
+          "input": 2139,
+          "output": 313,
+          "total": 2452
+        },
+        "level": "DEFAULT"
+      },
+      {
+        "id": "4abe9cd071ac6330",
+        "traceId": "09b53e150604a467fc02e1bf4be4f704",
+        "type": "GENERATION",
+        "name": "cascade-mistral",
+        "model": null,
+        "usageDetails": {
+          "input": 5154,
+          "output": 301,
+          "total": 5455
+        },
+        "level": "DEFAULT"
+      }
+    ]
+  },
+  {
+    "case_id": "DEMO-E42-R2",
+    "trace_id": "febe3000d61694776c7a5e19075214ff",
+    "expected": 2,
+    "observed": 2,
+    "entries": [
+      {
+        "id": "9156c7b130e5f00f",
+        "traceId": "febe3000d61694776c7a5e19075214ff",
+        "type": "GENERATION",
+        "name": "cascade-sol",
+        "model": null,
+        "usageDetails": {
+          "input": 2488,
+          "output": 821,
+          "total": 3309
+        },
+        "level": "DEFAULT"
+      },
+      {
+        "id": "2aedaf9f6912e8a5",
+        "traceId": "febe3000d61694776c7a5e19075214ff",
+        "type": "GENERATION",
+        "name": "cascade-mistral",
+        "model": null,
+        "usageDetails": {
+          "input": 5634,
+          "output": 716,
+          "total": 6350
+        },
+        "level": "DEFAULT"
+      }
+    ]
+  },
+  {
+    "case_id": "DEMO-04-R2",
+    "trace_id": "1b3500b1bc664bc673169a3b74c17113",
+    "expected": 0,
+    "observed": 0,
+    "entries": []
+  },
+  {
+    "case_id": "DEMO-05-R2",
+    "trace_id": "9b7b32a380103788391becbee60e14c5",
+    "expected": 2,
+    "observed": 2,
+    "entries": [
+      {
+        "id": "2b9ce0858231b9c5",
+        "traceId": "9b7b32a380103788391becbee60e14c5",
+        "type": "GENERATION",
+        "name": "cascade-sol",
+        "model": null,
+        "usageDetails": {
+          "input": 2141,
+          "output": 360,
+          "total": 2501
+        },
+        "level": "DEFAULT"
+      },
+      {
+        "id": "36484ba56865c352",
+        "traceId": "9b7b32a380103788391becbee60e14c5",
+        "type": "GENERATION",
+        "name": "cascade-mistral",
+        "model": null,
+        "usageDetails": {
+          "input": 5098,
+          "output": 500,
+          "total": 5598
+        },
+        "level": "DEFAULT"
+      }
+    ]
+  },
+  {
+    "case_id": "DEMO-01-R3",
+    "trace_id": "46a09de37ad5b069a0c9cf3a322ab0fa",
+    "expected": 1,
+    "observed": 1,
+    "entries": [
+      {
+        "id": "b514da2e309f9831",
+        "traceId": "46a09de37ad5b069a0c9cf3a322ab0fa",
+        "type": "GENERATION",
+        "name": "cascade-mistral",
+        "model": null,
+        "usageDetails": {
+          "input": 5146,
+          "output": 427,
+          "total": 5573
+        },
+        "level": "DEFAULT"
+      }
+    ]
+  },
+  {
+    "case_id": "DEMO-02-R3",
+    "trace_id": "09de0d69ddc40a16b9ee773d1c36abcc",
+    "expected": 1,
+    "observed": 1,
+    "entries": [
+      {
+        "id": "a65b03ae086be459",
+        "traceId": "09de0d69ddc40a16b9ee773d1c36abcc",
+        "type": "GENERATION",
+        "name": "cascade-mistral",
+        "model": null,
+        "usageDetails": {
+          "input": 5154,
+          "output": 323,
+          "total": 5477
+        },
+        "level": "DEFAULT"
+      }
+    ]
+  },
+  {
+    "case_id": "DEMO-E42-R3",
+    "trace_id": "8dd4dd695a536350b98912b1f2066f74",
+    "expected": 2,
+    "observed": 2,
+    "entries": [
+      {
+        "id": "21f639bee4a8c8f3",
+        "traceId": "8dd4dd695a536350b98912b1f2066f74",
+        "type": "GENERATION",
+        "name": "cascade-sol",
+        "model": null,
+        "usageDetails": {
+          "input": 2454,
+          "output": 719,
+          "total": 3173
+        },
+        "level": "DEFAULT"
+      },
+      {
+        "id": "12cd04ebfd713fab",
+        "traceId": "8dd4dd695a536350b98912b1f2066f74",
+        "type": "GENERATION",
+        "name": "cascade-mistral",
+        "model": null,
+        "usageDetails": {
+          "input": 5634,
+          "output": 730,
+          "total": 6364
+        },
+        "level": "DEFAULT"
+      }
+    ]
+  },
+  {
+    "case_id": "DEMO-04-R3",
+    "trace_id": "641145fbfbf91f225bde481c7a3bb1e5",
+    "expected": 0,
+    "observed": 0,
+    "entries": []
+  },
+  {
+    "case_id": "DEMO-05-R3",
+    "trace_id": "bd7dcde2de2afc062c138637b09aa6c6",
+    "expected": 2,
+    "observed": 2,
+    "entries": [
+      {
+        "id": "0a9b366b1413bc91",
+        "traceId": "bd7dcde2de2afc062c138637b09aa6c6",
+        "type": "GENERATION",
+        "name": "cascade-sol",
+        "model": null,
+        "usageDetails": {
+          "input": 2141,
+          "output": 367,
+          "total": 2508
+        },
+        "level": "DEFAULT"
+      },
+      {
+        "id": "940e6af5084435ed",
+        "traceId": "bd7dcde2de2afc062c138637b09aa6c6",
+        "type": "GENERATION",
+        "name": "cascade-mistral",
+        "model": null,
+        "usageDetails": {
+          "input": 5098,
+          "output": 394,
+          "total": 5492
+        },
+        "level": "DEFAULT"
+      }
+    ]
+  }
+]
