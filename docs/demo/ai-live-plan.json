@@ -1,0 +1,53 @@
+{
+  "prepared_on": "2026-12-03",
+  "mode": "completed_local_release_live",
+  "release_tag": "lab6-release-delivery-2026-11-26",
+  "runtime_commit": "1a44f7186ef6cb97ed2e5888e9a94bc1a5cae13e",
+  "production_url": "https://siiski-volchkova-shared-repository-ic7x.onrender.com",
+  "cases": [
+    "DEMO-01",
+    "DEMO-02",
+    "DEMO-E42",
+    "DEMO-04",
+    "DEMO-05"
+  ],
+  "repetitions": 3,
+  "cache": "cold for independent model repetitions; record cache_hit, do not mix with new generations",
+  "paid_budget_rub": 10,
+  "rub_per_usd": 89,
+  "mistral_tariff": "user-confirmed Free; enforce actual provider RPM/TPM",
+  "maximum_model_attempts_per_job": 2,
+  "request_timeout_seconds": {
+    "mistral": 30,
+    "sol": 45
+  },
+  "do_not_reset_previous_spend_or_unknown_reserves": true,
+  "production_writes": "none",
+  "collect": [
+    "request_id",
+    "input_and_history",
+    "kb_version",
+    "raw_card",
+    "assessment",
+    "final_card",
+    "handoff",
+    "route_reason",
+    "cache_hit",
+    "trace_id",
+    "usage",
+    "end_to_end_ms",
+    "stage_latency_ms",
+    "billing_status",
+    "cost_rub",
+    "unknown_reserve_rub"
+  ],
+  "pending": [
+    "participant semantic review",
+    "team production rehearsal"
+  ],
+  "human_review": "human confirms semantic applicability; no invented scores",
+  "completed_on": "2026-12-07",
+  "actual_production_revision": "709d4361e391e7c0653b2e6d1e560357b2a30880",
+  "runtime_sources_match_production": true,
+  "evidence": "../../ml/experiments/lab6-live-20261207/summary.json"
+}

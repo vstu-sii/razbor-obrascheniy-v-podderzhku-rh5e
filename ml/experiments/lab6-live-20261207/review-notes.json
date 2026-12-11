@@ -1,0 +1,15 @@
+{
+  "scope": "agent observations on saved fresh outputs, not participant human ratings",
+  "notes": [
+    {
+      "case_id": "DEMO-E42-R1",
+      "finding": "Sol treats a conditional KB instruction as an already established customer fact",
+      "input_text": "Импорт CSV показывает E42, что делать?",
+      "input_history": [],
+      "reply_excerpt": "Поскольку формат CSV UTF-8 уже проверен и импорт уже повторялся, повторять эти проверки не нужно.",
+      "explanation": "В обращении и истории не сказано, что клиент проверял UTF-8 и повторял импорт. Условие статьи нельзя использовать как факт о клиенте.",
+      "contract_pass_does_not_establish_semantic_correctness": true,
+      "human_rating": null
+    }
+  ]
+}

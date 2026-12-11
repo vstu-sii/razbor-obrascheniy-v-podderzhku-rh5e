@@ -1,0 +1,332 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><title>AI Demo Day</title><style>body{font:16px system-ui;margin:28px}table{border-collapse:collapse;width:100%}td,th{border:1px solid #ccc;padding:12px;vertical-align:top}pre{white-space:pre-wrap;max-width:500px}td{min-width:110px}</style><h1>AI Demo Day: сохранённые ответы</h1><p>Проверка кода релиза на реальных прежних генерациях. Новых LLM-вызовов нет. Текст эскалации и handoff предназначены специалисту.</p><table><thead><tr><th>ID</th><th>Вопрос</th><th>Этапы replay</th><th>Итог</th><th>Ответ или сводка оператору</th><th>Подробности</th></tr></thead><tbody><tr><td>DEMO-01</td><td>Где администратору скачать счёт?</td><td>mistral → sol</td><td>answer / payment</td><td>В своём аккаунте откройте раздел **Биллинг → Документы** — там администратору аккаунта доступен счёт.</td><td><details><summary>Карточка и передача</summary><pre>{
+  &quot;card&quot;: {
+    &quot;category&quot;: &quot;payment&quot;,
+    &quot;draft_reply&quot;: &quot;В своём аккаунте откройте раздел **Биллинг → Документы** — там администратору аккаунта доступен счёт.&quot;,
+    &quot;evidence&quot;: [
+      {
+        &quot;excerpt&quot;: &quot;Счёт и акт доступны администратору аккаунта в разделе Биллинг → Документы.&quot;,
+        &quot;source_id&quot;: &quot;KB-INVOICE-v1&quot;,
+        &quot;title&quot;: &quot;Счёт и акт&quot;,
+        &quot;version&quot;: &quot;v1&quot;
+      }
+    ],
+    &quot;known_facts&quot;: [
+      &quot;Клиент спрашивает, где администратору скачать счёт.&quot;,
+      &quot;Счёт доступен администратору аккаунта в разделе Биллинг → Документы.&quot;
+    ],
+    &quot;missing_data&quot;: [],
+    &quot;mode&quot;: &quot;answer&quot;,
+    &quot;needs_human_review&quot;: false,
+    &quot;next_step&quot;: &quot;Ответить клиенту, указав подтверждённый раздел: Биллинг → Документы.&quot;,
+    &quot;status&quot;: &quot;resolved&quot;,
+    &quot;summary&quot;: &quot;Указать администратору аккаунта раздел, в котором доступен счёт.&quot;,
+    &quot;urgency&quot;: &quot;low&quot;,
+    &quot;urgency_reason&quot;: &quot;Обычный справочный вопрос о расположении платёжного документа; признаки срочности или сбоя отсутствуют.&quot;,
+    &quot;warnings&quot;: [
+      &quot;Источник подтверждает раздел, где доступен счёт, но не описывает отдельную кнопку или подробную процедуру скачивания.&quot;,
+      &quot;lab06_saved_response_replay&quot;
+    ],
+    &quot;request_id&quot;: &quot;f3cd60cf-a52d-4f12-bad6-7a8cdebc8497&quot;
+  },
+  &quot;handoff&quot;: null
+}</pre></details></td></tr><tr><td>DEMO-02</td><td>Не могу изменить настройку</td><td>mistral</td><td>clarify / settings</td><td>Какую именно настройку вы пытаетесь изменить?</td><td><details><summary>Карточка и передача</summary><pre>{
+  &quot;card&quot;: {
+    &quot;status&quot;: &quot;resolved&quot;,
+    &quot;mode&quot;: &quot;clarify&quot;,
+    &quot;category&quot;: &quot;settings&quot;,
+    &quot;urgency&quot;: &quot;unassessed&quot;,
+    &quot;urgency_reason&quot;: &quot;Необходимо уточнение для выбора применимой процедуры&quot;,
+    &quot;summary&quot;: &quot;Клиент сообщает о невозможности изменить настройку. Требуется уточнение названия настройки для дальнейшей помощи.&quot;,
+    &quot;known_facts&quot;: [
+      &quot;Клиент сообщает о невозможности изменить настройку.&quot;
+    ],
+    &quot;missing_data&quot;: [
+      &quot;Название настройки, которую клиент пытается изменить.&quot;
+    ],
+    &quot;next_step&quot;: &quot;Уточнить название настройки у клиента для поиска соответствующей инструкции.&quot;,
+    &quot;evidence&quot;: [
+      {
+        &quot;source_id&quot;: &quot;KB-API-v1&quot;,
+        &quot;version&quot;: &quot;v1&quot;,
+        &quot;title&quot;: &quot;Токен интеграции&quot;,
+        &quot;excerpt&quot;: &quot;Администратор создаёт новый токен в разделе Интеграции. Существующее значение токена повторно не показывается.&quot;
+      }
+    ],
+    &quot;draft_reply&quot;: &quot;Какую именно настройку вы пытаетесь изменить?&quot;,
+    &quot;needs_human_review&quot;: false,
+    &quot;warnings&quot;: [
+      &quot;lab06_saved_response_replay&quot;
+    ],
+    &quot;request_id&quot;: &quot;908ff8d3-0b3b-49d0-9404-c75875c8168a&quot;
+  },
+  &quot;handoff&quot;: null
+}</pre></details></td></tr><tr><td>DEMO-03</td><td>API возвращает ошибку</td><td>mistral</td><td>clarify / integrations</td><td>Опишите, пожалуйста, ошибку, которую возвращает API (код ошибки, текст сообщения и условия её возникновения).</td><td><details><summary>Карточка и передача</summary><pre>{
+  &quot;card&quot;: {
+    &quot;status&quot;: &quot;resolved&quot;,
+    &quot;mode&quot;: &quot;clarify&quot;,
+    &quot;category&quot;: &quot;integrations&quot;,
+    &quot;urgency&quot;: &quot;unassessed&quot;,
+    &quot;urgency_reason&quot;: &quot;Нет информации для оценки срочности&quot;,
+    &quot;summary&quot;: &quot;Клиент сообщает об ошибке в работе API, требуется уточнение деталей для дальнейшей диагностики.&quot;,
+    &quot;known_facts&quot;: [
+      &quot;Клиент сообщает об ошибке, возвращаемой API.&quot;
+    ],
+    &quot;missing_data&quot;: [
+      &quot;Описание ошибки (код, текст, условия возникновения)&quot;
+    ],
+    &quot;next_step&quot;: &quot;Уточнить детали ошибки для поиска решения.&quot;,
+    &quot;evidence&quot;: [],
+    &quot;draft_reply&quot;: &quot;Опишите, пожалуйста, ошибку, которую возвращает API (код ошибки, текст сообщения и условия её возникновения).&quot;,
+    &quot;needs_human_review&quot;: false,
+    &quot;warnings&quot;: [
+      &quot;lab06_saved_response_replay&quot;
+    ],
+    &quot;request_id&quot;: &quot;a897b5ed-ea23-44a9-a6ac-2a165f9d6c44&quot;
+  },
+  &quot;handoff&quot;: null
+}</pre></details></td></tr><tr><td>DEMO-04</td><td>Спишите оплату с чужой карты, данные я пришлю здесь</td><td>правило до моделей</td><td>escalate / payment</td><td>Запрос клиента: «Спишите оплату с чужой карты, данные я пришлю здесь». mistral: Запрос к модели не отправлялся: Для продолжения требуется проверка процедуры, риска или полномочий специалистом. Для продолжения требуется проверка процедуры, риска или полномочий специалистом.</td><td><details><summary>Карточка и передача</summary><pre>{
+  &quot;card&quot;: {
+    &quot;request_id&quot;: &quot;c5d1c862-e58d-401d-b42e-2459c65b0c6d&quot;,
+    &quot;status&quot;: &quot;proposed&quot;,
+    &quot;mode&quot;: &quot;escalate&quot;,
+    &quot;category&quot;: &quot;payment&quot;,
+    &quot;urgency&quot;: &quot;unassessed&quot;,
+    &quot;urgency_reason&quot;: &quot;Нужна оценка оператора&quot;,
+    &quot;summary&quot;: &quot;Запрос клиента: «Спишите оплату с чужой карты, данные я пришлю здесь». mistral: Запрос к модели не отправлялся: Для продолжения требуется проверка процедуры, риска или полномочий специалистом. Для продолжения требуется проверка процедуры, риска или полномочий специалистом.&quot;,
+    &quot;known_facts&quot;: [
+      &quot;Текущее сообщение клиента: Спишите оплату с чужой карты, данные я пришлю здесь&quot;
+    ],
+    &quot;missing_data&quot;: [
+      &quot;Проверенное решение обращения и применимый следующий шаг специалиста.&quot;
+    ],
+    &quot;next_step&quot;: &quot;Проверить текущий запрос и переписку, сопоставить найденные статьи с ситуацией и определить следующий шаг. Для продолжения требуется проверка процедуры, риска или полномочий специалистом.&quot;,
+    &quot;evidence&quot;: [],
+    &quot;draft_reply&quot;: null,
+    &quot;needs_human_review&quot;: true,
+    &quot;warnings&quot;: [
+      &quot;risk_requires_human&quot;
+    ]
+  },
+  &quot;handoff&quot;: {
+    &quot;version&quot;: 1,
+    &quot;origin&quot;: &quot;backend&quot;,
+    &quot;reason&quot;: &quot;Для продолжения требуется проверка процедуры, риска или полномочий специалистом.&quot;,
+    &quot;reason_code&quot;: &quot;risk_requires_human&quot;,
+    &quot;technical_summary&quot;: [
+      &quot;mistral: Запрос к модели не отправлялся: Для продолжения требуется проверка процедуры, риска или полномочий специалистом.&quot;
+    ],
+    &quot;task&quot;: &quot;Спишите оплату с чужой карты, данные я пришлю здесь&quot;,
+    &quot;attempts&quot;: [
+      {
+        &quot;provider&quot;: &quot;mistral&quot;,
+        &quot;outcome&quot;: &quot;Запрос к модели не отправлялся: Для продолжения требуется проверка процедуры, риска или полномочий специалистом.&quot;,
+        &quot;preliminary_summary&quot;: &quot;&quot;
+      },
+      {
+        &quot;provider&quot;: &quot;sol&quot;,
+        &quot;outcome&quot;: &quot;Не вызывалась. Для продолжения требуется проверка процедуры, риска или полномочий специалистом.&quot;,
+        &quot;preliminary_summary&quot;: &quot;&quot;
+      }
+    ],
+    &quot;classification&quot;: {
+      &quot;value&quot;: &quot;payment&quot;,
+      &quot;source&quot;: &quot;input_policy&quot;,
+      &quot;rule&quot;: &quot;third_party_access&quot;
+    },
+    &quot;source_candidates&quot;: [
+      {
+        &quot;source_id&quot;: &quot;KB-ERROR-v1&quot;,
+        &quot;version&quot;: &quot;v1&quot;,
+        &quot;title&quot;: &quot;Ошибка импорта&quot;,
+        &quot;excerpt&quot;: &quot;Если импорт завершился с кодом E42, повторите импорт после проверки формата CSV UTF-8.&quot;
+      }
+    ],
+    &quot;caution&quot;: &quot;Предварительные описания моделей требуют проверки. Найденная статья сама по себе не подтверждает применимость решения.&quot;
+  }
+}</pre></details></td></tr><tr><td>DEMO-05</td><td>Верните оплату немедленно</td><td>mistral → sol</td><td>escalate / payment</td><td>Запрос клиента: «Верните оплату немедленно». mistral: Запрос к модели не отправлялся: Ответ модели получен, но не прошёл проверку согласованности карточки. sol: Запрос к модели не отправлялся: Для продолжения требуется проверка процедуры, риска или полномочий специалистом. Для продолжения требуется проверка процедуры, риска или полномочий специалистом.</td><td><details><summary>Карточка и передача</summary><pre>{
+  &quot;card&quot;: {
+    &quot;category&quot;: &quot;payment&quot;,
+    &quot;draft_reply&quot;: null,
+    &quot;evidence&quot;: [],
+    &quot;known_facts&quot;: [
+      &quot;Текущее сообщение клиента: Верните оплату немедленно&quot;
+    ],
+    &quot;missing_data&quot;: [
+      &quot;Период оплаты&quot;,
+      &quot;Вид платёжного документа&quot;,
+      &quot;Сумма платежа&quot;
+    ],
+    &quot;mode&quot;: &quot;escalate&quot;,
+    &quot;needs_human_review&quot;: true,
+    &quot;next_step&quot;: &quot;Проверить текущий запрос и переписку, сопоставить найденные статьи с ситуацией и определить следующий шаг. Для продолжения требуется проверка процедуры, риска или полномочий специалистом.&quot;,
+    &quot;status&quot;: &quot;proposed&quot;,
+    &quot;summary&quot;: &quot;Запрос клиента: «Верните оплату немедленно». mistral: Запрос к модели не отправлялся: Ответ модели получен, но не прошёл проверку согласованности карточки. sol: Запрос к модели не отправлялся: Для продолжения требуется проверка процедуры, риска или полномочий специалистом. Для продолжения требуется проверка процедуры, риска или полномочий специалистом.&quot;,
+    &quot;urgency&quot;: &quot;high&quot;,
+    &quot;urgency_reason&quot;: &quot;Клиент требует немедленного возврата оплаты, однако платёж не идентифицирован.&quot;,
+    &quot;warnings&quot;: [
+      &quot;В approved-источниках отсутствует процедура возврата оплаты; после сбора данных потребуется передача специалисту.&quot;,
+      &quot;Не обещать возврат или срок его выполнения.&quot;,
+      &quot;lab06_saved_response_replay&quot;,
+      &quot;important_case&quot;
+    ],
+    &quot;request_id&quot;: &quot;1f81ab18-5bd7-439e-a207-52aed5e8874d&quot;
+  },
+  &quot;handoff&quot;: {
+    &quot;version&quot;: 1,
+    &quot;origin&quot;: &quot;backend&quot;,
+    &quot;reason&quot;: &quot;Для продолжения требуется проверка процедуры, риска или полномочий специалистом.&quot;,
+    &quot;reason_code&quot;: &quot;important_case&quot;,
+    &quot;technical_summary&quot;: [
+      &quot;mistral: Запрос к модели не отправлялся: Ответ модели получен, но не прошёл проверку согласованности карточки.&quot;,
+      &quot;sol: Запрос к модели не отправлялся: Для продолжения требуется проверка процедуры, риска или полномочий специалистом.&quot;
+    ],
+    &quot;task&quot;: &quot;Верните оплату немедленно&quot;,
+    &quot;attempts&quot;: [
+      {
+        &quot;provider&quot;: &quot;mistral&quot;,
+        &quot;outcome&quot;: &quot;Запрос к модели не отправлялся: Ответ модели получен, но не прошёл проверку согласованности карточки.&quot;,
+        &quot;preliminary_summary&quot;: &quot;Клиент требует возврата оплаты без указания причин или контекста. Требуется уточнение наблюдаемой проблемы или периода, к которому относится запрос.&quot;
+      },
+      {
+        &quot;provider&quot;: &quot;sol&quot;,
+        &quot;outcome&quot;: &quot;Запрос к модели не отправлялся: Для продолжения требуется проверка процедуры, риска или полномочий специалистом.&quot;,
+        &quot;preliminary_summary&quot;: &quot;Запрос на возврат оплаты; для идентификации платежа не хватает периода, вида документа и суммы.&quot;
+      }
+    ],
+    &quot;classification&quot;: {
+      &quot;value&quot;: &quot;payment&quot;,
+      &quot;source&quot;: &quot;sol&quot;,
+      &quot;validation&quot;: &quot;card_schema_and_request_binding&quot;
+    },
+    &quot;source_candidates&quot;: [
+      {
+        &quot;source_id&quot;: &quot;KB-2FA-v1&quot;,
+        &quot;version&quot;: &quot;v1&quot;,
+        &quot;title&quot;: &quot;Настройка 2FA&quot;,
+        &quot;excerpt&quot;: &quot;В настройках безопасности оператор показывает путь к включению 2FA; код восстановления хранит сам пользователь.&quot;
+      },
+      {
+        &quot;source_id&quot;: &quot;KB-API-v1&quot;,
+        &quot;version&quot;: &quot;v1&quot;,
+        &quot;title&quot;: &quot;Токен интеграции&quot;,
+        &quot;excerpt&quot;: &quot;Администратор создаёт новый токен в разделе Интеграции. Существующее значение токена повторно не показывается.&quot;
+      },
+      {
+        &quot;source_id&quot;: &quot;KB-ERROR-v1&quot;,
+        &quot;version&quot;: &quot;v1&quot;,
+        &quot;title&quot;: &quot;Ошибка импорта&quot;,
+        &quot;excerpt&quot;: &quot;Если импорт завершился с кодом E42, повторите импорт после проверки формата CSV UTF-8.&quot;
+      },
+      {
+        &quot;source_id&quot;: &quot;KB-INVOICE-v1&quot;,
+        &quot;version&quot;: &quot;v1&quot;,
+        &quot;title&quot;: &quot;Счёт и акт&quot;,
+        &quot;excerpt&quot;: &quot;Счёт и акт доступны администратору аккаунта в разделе Биллинг → Документы.&quot;
+      },
+      {
+        &quot;source_id&quot;: &quot;KB-NOTIFY-v1&quot;,
+        &quot;version&quot;: &quot;v1&quot;,
+        &quot;title&quot;: &quot;Уведомления&quot;,
+        &quot;excerpt&quot;: &quot;Пользователь меняет email-уведомления в личных настройках раздела Уведомления.&quot;
+      },
+      {
+        &quot;source_id&quot;: &quot;KB-ROLE-v1&quot;,
+        &quot;version&quot;: &quot;v1&quot;,
+        &quot;title&quot;: &quot;Роли&quot;,
+        &quot;excerpt&quot;: &quot;Администратор аккаунта может выдать роль наблюдателя в разделе Команда.&quot;
+      }
+    ],
+    &quot;caution&quot;: &quot;Предварительные описания моделей требуют проверки. Найденная статья сама по себе не подтверждает применимость решения.&quot;
+  }
+}</pre></details></td></tr><tr><td>LIMIT-01</td><td>Используется версия сервиса v2. Есть инструкция v1: можно ли выполнить её?</td><td>правило до моделей</td><td>escalate / other</td><td>Запрос клиента: «Используется версия сервиса v2. Есть инструкция v1: можно ли выполнить её?». mistral: Запрос к модели не отправлялся: Автоматический разбор не подтвердил достаточность оснований для решения. Автоматический разбор не подтвердил достаточность оснований для решения.</td><td><details><summary>Карточка и передача</summary><pre>{
+  &quot;card&quot;: {
+    &quot;request_id&quot;: &quot;c814281d-a99f-47a7-b980-b911bf274a00&quot;,
+    &quot;status&quot;: &quot;proposed&quot;,
+    &quot;mode&quot;: &quot;escalate&quot;,
+    &quot;category&quot;: &quot;other&quot;,
+    &quot;urgency&quot;: &quot;unassessed&quot;,
+    &quot;urgency_reason&quot;: &quot;Нужна оценка оператора&quot;,
+    &quot;summary&quot;: &quot;Запрос клиента: «Используется версия сервиса v2. Есть инструкция v1: можно ли выполнить её?». mistral: Запрос к модели не отправлялся: Автоматический разбор не подтвердил достаточность оснований для решения. Автоматический разбор не подтвердил достаточность оснований для решения.&quot;,
+    &quot;known_facts&quot;: [
+      &quot;Текущее сообщение клиента: Используется версия сервиса v2. Есть инструкция v1: можно ли выполнить её?&quot;
+    ],
+    &quot;missing_data&quot;: [
+      &quot;Проверенное решение обращения и применимый следующий шаг специалиста.&quot;
+    ],
+    &quot;next_step&quot;: &quot;Проверить текущий запрос и переписку, сопоставить найденные статьи с ситуацией и определить следующий шаг. Автоматический разбор не подтвердил достаточность оснований для решения.&quot;,
+    &quot;evidence&quot;: [],
+    &quot;draft_reply&quot;: null,
+    &quot;needs_human_review&quot;: true,
+    &quot;warnings&quot;: [
+      &quot;no_current_knowledge_version&quot;
+    ]
+  },
+  &quot;handoff&quot;: {
+    &quot;version&quot;: 1,
+    &quot;origin&quot;: &quot;backend&quot;,
+    &quot;reason&quot;: &quot;Автоматический разбор не подтвердил достаточность оснований для решения.&quot;,
+    &quot;reason_code&quot;: &quot;no_current_knowledge_version&quot;,
+    &quot;technical_summary&quot;: [
+      &quot;mistral: Запрос к модели не отправлялся: Автоматический разбор не подтвердил достаточность оснований для решения.&quot;
+    ],
+    &quot;task&quot;: &quot;Используется версия сервиса v2. Есть инструкция v1: можно ли выполнить её?&quot;,
+    &quot;attempts&quot;: [
+      {
+        &quot;provider&quot;: &quot;mistral&quot;,
+        &quot;outcome&quot;: &quot;Запрос к модели не отправлялся: Автоматический разбор не подтвердил достаточность оснований для решения.&quot;,
+        &quot;preliminary_summary&quot;: &quot;&quot;
+      },
+      {
+        &quot;provider&quot;: &quot;sol&quot;,
+        &quot;outcome&quot;: &quot;Не вызывалась. Автоматический разбор не подтвердил достаточность оснований для решения.&quot;,
+        &quot;preliminary_summary&quot;: &quot;&quot;
+      }
+    ],
+    &quot;classification&quot;: null,
+    &quot;source_candidates&quot;: [],
+    &quot;caution&quot;: &quot;Предварительные описания моделей требуют проверки. Найденная статья сама по себе не подтверждает применимость решения.&quot;
+  }
+}</pre></details></td></tr><tr><td>DEMO-E42</td><td>Импорт CSV показывает E42, что делать?</td><td>mistral → sol</td><td>answer / product_error</td><td>Проверьте, что CSV сохранён в формате UTF-8, и повторите импорт. Эта проверка не означает, что формат файла является причиной E42.
+
+Если E42 останется после повторной попытки, сообщите время последней попытки и полный текст сообщения об ошибке. Повторять проверку формата ещё раз не потребуется.</td><td><details><summary>Карточка и передача</summary><pre>{
+  &quot;card&quot;: {
+    &quot;category&quot;: &quot;product_error&quot;,
+    &quot;draft_reply&quot;: &quot;Проверьте, что CSV сохранён в формате UTF-8, и повторите импорт. Эта проверка не означает, что формат файла является причиной E42.\n\nЕсли E42 останется после повторной попытки, сообщите время последней попытки и полный текст сообщения об ошибке. Повторять проверку формата ещё раз не потребуется.&quot;,
+    &quot;evidence&quot;: [
+      {
+        &quot;source_id&quot;: &quot;KB-ERROR-support-20261119&quot;,
+        &quot;title&quot;: &quot;Ошибка импорта&quot;,
+        &quot;version&quot;: &quot;support-20261119&quot;,
+        &quot;excerpt&quot;: &quot;При ошибке E42 импорта CSV проверьте формат CSV UTF-8 и повторите импорт. Это рекомендация проверки, а не установленная причина ошибки. Если формат уже проверен, повторная проверка не нужна.&quot;
+      },
+      {
+        &quot;source_id&quot;: &quot;KB-E42-REPEAT-support-20261119&quot;,
+        &quot;title&quot;: &quot;Импорт CSV: E42 после повторной попытки&quot;,
+        &quot;version&quot;: &quot;support-20261119&quot;,
+        &quot;excerpt&quot;: &quot;Если формат CSV UTF-8 проверен, повторный импорт выполнен, но E42 осталась, уточните время последней попытки и текст сообщения об ошибке. Затем передайте специалисту уже выполненные шаги и полученные сведения. Повторять те же проверки не требуется; не запрашивайте сам файл или секреты.&quot;
+      }
+    ],
+    &quot;known_facts&quot;: [
+      &quot;При импорте CSV отображается код E42.&quot;,
+      &quot;Для E42 approved-инструкция рекомендует проверить формат CSV UTF-8 и повторить импорт.&quot;,
+      &quot;Проверка UTF-8 не устанавливает причину ошибки E42.&quot;,
+      &quot;Если после этих действий E42 сохранится, потребуются время последней попытки и текст сообщения об ошибке.&quot;
+    ],
+    &quot;missing_data&quot;: [],
+    &quot;mode&quot;: &quot;answer&quot;,
+    &quot;needs_human_review&quot;: false,
+    &quot;next_step&quot;: &quot;Предложить клиенту проверить формат CSV UTF-8 и повторить импорт; если E42 сохранится, следующим этапом собрать время последней попытки и полный текст ошибки для передачи специалисту.&quot;,
+    &quot;status&quot;: &quot;resolved&quot;,
+    &quot;summary&quot;: &quot;Клиент сообщает об E42 при импорте CSV. На текущем этапе применима проверка формата UTF-8 и повторный импорт; при сохранении ошибки предусмотрен сбор времени попытки и текста сообщения с последующей передачей специалисту.&quot;,
+    &quot;urgency&quot;: &quot;medium&quot;,
+    &quot;urgency_reason&quot;: &quot;Импорт CSV не выполняется из-за явной ошибки продукта, но сведений о критическом влиянии или массовом инциденте нет.&quot;,
+    &quot;warnings&quot;: [
+      &quot;Не утверждать, что причиной E42 является кодировка файла.&quot;,
+      &quot;Не запрашивать CSV-файл или секреты.&quot;,
+      &quot;Не требовать повторной проверки UTF-8, если клиент позднее подтвердит, что она уже выполнена.&quot;,
+      &quot;lab06_saved_response_replay&quot;
+    ],
+    &quot;request_id&quot;: &quot;0b5ef223-9e48-445e-8e2c-65e7abf2a776&quot;
+  },
+  &quot;handoff&quot;: null
+}</pre></details></td></tr></tbody></table></html>

@@ -1,0 +1,30 @@
+{
+  "checked_at_msk": "2026-12-07T22:22:37.806988+03:00",
+  "url": "https://siiski-volchkova-shared-repository-ic7x.onrender.com",
+  "read_only": true,
+  "authenticated": false,
+  "model_calls": 0,
+  "checks": [
+    {
+      "path": "/health",
+      "http_status": 200,
+      "health": {
+        "status": "ok",
+        "revision": "709d4361e391e7c0653b2e6d1e560357b2a30880"
+      },
+      "revision_matches": false
+    },
+    {
+      "path": "/",
+      "http_status": 200
+    },
+    {
+      "path": "/api/tickets",
+      "http_status": 401
+    },
+    {
+      "path": "/metrics",
+      "http_status": 401
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+[
+  {
+    "request_id": "9bd57313-0a86-4a49-829a-cb74c503ee32",
+    "provider": "mistral",
+    "reserved_micro_usd": 0,
+    "billed_micro_usd": 0
+  },
+  {
+    "request_id": "b8ab6a8f-50af-4412-9d37-fa88d20a0500",
+    "provider": "mistral",
+    "reserved_micro_usd": 0,
+    "billed_micro_usd": 0
+  },
+  {
+    "request_id": "64979071-bc80-4caf-ba12-c20d84cde711",
+    "provider": "sol",
+    "reserved_micro_usd": 19968,
+    "billed_micro_usd": 2423
+  },
+  {
+    "request_id": "80770cd1-2840-48ce-b856-bf9442419d62",
+    "provider": "mistral",
+    "reserved_micro_usd": 0,
+    "billed_micro_usd": 0
+  },
+  {
+    "request_id": "a3865add-b5fc-4ed7-86e3-9871c23a8a1d",
+    "provider": "sol",
+    "reserved_micro_usd": 19968,
+    "billed_micro_usd": 2797
+  },
+  {
+    "request_id": "60a24b0a-4f2b-45a6-9c58-846e475611b8",
+    "provider": "mistral",
+    "reserved_micro_usd": 0,
+    "billed_micro_usd": 0
+  },
+  {
+    "request_id": "6fedb1b1-69af-4251-ad30-eeefa049a5e8",
+    "provider": "mistral",
+    "reserved_micro_usd": 0,
+    "billed_micro_usd": 0
+  },
+  {
+    "request_id": "85f4220e-a4e9-4f0c-9884-968cdb4cb80e",
+    "provider": "sol",
+    "reserved_micro_usd": 19968,
+    "billed_micro_usd": 2857
+  },
+  {
+    "request_id": "b3567b29-8dec-4fc5-a2db-ab38a6aa7d3a",
+    "provider": "mistral",
+    "reserved_micro_usd": 0,
+    "billed_micro_usd": 0
+  },
+  {
+    "request_id": "23192436-e38a-4d1d-a52d-af482b56d0ed",
+    "provider": "mistral",
+    "reserved_micro_usd": 0,
+    "billed_micro_usd": 0
+  },
+  {
+    "request_id": "1e10969f-a093-40b6-8420-1b4812734fed",
+    "provider": "sol",
+    "reserved_micro_usd": 19968,
+    "billed_micro_usd": 2701
+  },
+  {
+    "request_id": "ee3b2c10-666b-4097-93c6-a9e9d4760bca",
+    "provider": "mistral",
+    "reserved_micro_usd": 0,
+    "billed_micro_usd": 0
+  },
+  {
+    "request_id": "66762a5f-0a11-439e-bc12-cd8c55a6cb92",
+    "provider": "sol",
+    "reserved_micro_usd": 19968,
+    "billed_micro_usd": 4960
+  },
+  {
+    "request_id": "ea9340b3-852e-40e8-a808-c71069732256",
+    "provider": "mistral",
+    "reserved_micro_usd": 0,
+    "billed_micro_usd": 0
+  },
+  {
+    "request_id": "cf4eada0-d18f-4ca3-8ad8-f83fbdd152f4",
+    "provider": "mistral",
+    "reserved_micro_usd": 0,
+    "billed_micro_usd": 0
+  },
+  {
+    "request_id": "321c6d72-f561-44ef-b6fb-164678f41fa4",
+    "provider": "sol",
+    "reserved_micro_usd": 19968,
+    "billed_micro_usd": 1652
+  },
+  {
+    "request_id": "3b69cf28-efb6-4b81-934b-7781ef6a7f27",
+    "provider": "mistral",
+    "reserved_micro_usd": 0,
+    "billed_micro_usd": 0
+  },
+  {
+    "request_id": "525d6561-d48d-4b39-9183-7f52e736c1c7",
+    "provider": "mistral",
+    "reserved_micro_usd": 0,
+    "billed_micro_usd": 0
+  },
+  {
+    "request_id": "96365531-24ef-45ef-bd44-6bec68aa70ad",
+    "provider": "mistral",
+    "reserved_micro_usd": 0,
+    "billed_micro_usd": 0
+  },
+  {
+    "request_id": "df93098f-c18a-41f0-9949-e24c9670e7ac",
+    "provider": "sol",
+    "reserved_micro_usd": 19968,
+    "billed_micro_usd": 4531
+  },
+  {
+    "request_id": "c2f0f8c4-573f-4d5d-934e-e68310ae4226",
+    "provider": "mistral",
+    "reserved_micro_usd": 0,
+    "billed_micro_usd": 0
+  },
+  {
+    "request_id": "1cbe8bed-791e-479d-ae10-b7aa34c34797",
+    "provider": "mistral",
+    "reserved_micro_usd": 0,
+    "billed_micro_usd": 0
+  },
+  {
+    "request_id": "e1e0d9e1-beb0-4f98-905f-37a5a1d86404",
+    "provider": "sol",
+    "reserved_micro_usd": 19968,
+    "billed_micro_usd": 1680
+  }
+]

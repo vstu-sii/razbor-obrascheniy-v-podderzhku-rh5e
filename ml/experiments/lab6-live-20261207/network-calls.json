@@ -1,0 +1,142 @@
+[
+  {
+    "id": "9bd57313-0a86-4a49-829a-cb74c503ee32",
+    "case_id": "DEMO-01-R1",
+    "provider": "mistral",
+    "technical": 34113,
+    "utc": "2026-12-07T19:25:55.342467+00:00"
+  },
+  {
+    "id": "b8ab6a8f-50af-4412-9d37-fa88d20a0500",
+    "case_id": "DEMO-02-R1",
+    "provider": "mistral",
+    "technical": 34179,
+    "utc": "2026-12-07T19:26:25.639268+00:00"
+  },
+  {
+    "id": "64979071-bc80-4caf-ba12-c20d84cde711",
+    "case_id": "DEMO-02-R1",
+    "provider": "sol",
+    "technical": 19299,
+    "utc": "2026-12-07T19:26:31.201281+00:00"
+  },
+  {
+    "id": "80770cd1-2840-48ce-b856-bf9442419d62",
+    "case_id": "DEMO-E42-R1",
+    "provider": "mistral",
+    "technical": 36552,
+    "utc": "2026-12-07T19:26:56.260428+00:00"
+  },
+  {
+    "id": "a3865add-b5fc-4ed7-86e3-9871c23a8a1d",
+    "case_id": "DEMO-E42-R1",
+    "provider": "sol",
+    "technical": 21476,
+    "utc": "2026-12-07T19:27:06.866536+00:00"
+  },
+  {
+    "id": "6fedb1b1-69af-4251-ad30-eeefa049a5e8",
+    "case_id": "DEMO-05-R1",
+    "provider": "mistral",
+    "technical": 33861,
+    "utc": "2026-12-07T19:28:06.927367+00:00"
+  },
+  {
+    "id": "85f4220e-a4e9-4f0c-9884-968cdb4cb80e",
+    "case_id": "DEMO-05-R1",
+    "provider": "sol",
+    "technical": 19298,
+    "utc": "2026-12-07T19:28:16.736998+00:00"
+  },
+  {
+    "id": "b3567b29-8dec-4fc5-a2db-ab38a6aa7d3a",
+    "case_id": "DEMO-01-R2",
+    "provider": "mistral",
+    "technical": 34113,
+    "utc": "2026-12-07T19:28:37.451422+00:00"
+  },
+  {
+    "id": "23192436-e38a-4d1d-a52d-af482b56d0ed",
+    "case_id": "DEMO-02-R2",
+    "provider": "mistral",
+    "technical": 34179,
+    "utc": "2026-12-07T19:29:07.696322+00:00"
+  },
+  {
+    "id": "1e10969f-a093-40b6-8420-1b4812734fed",
+    "case_id": "DEMO-02-R2",
+    "provider": "sol",
+    "technical": 19299,
+    "utc": "2026-12-07T19:29:12.838140+00:00"
+  },
+  {
+    "id": "ee3b2c10-666b-4097-93c6-a9e9d4760bca",
+    "case_id": "DEMO-E42-R2",
+    "provider": "mistral",
+    "technical": 36552,
+    "utc": "2026-12-07T19:29:38.342101+00:00"
+  },
+  {
+    "id": "66762a5f-0a11-439e-bc12-cd8c55a6cb92",
+    "case_id": "DEMO-E42-R2",
+    "provider": "sol",
+    "technical": 21598,
+    "utc": "2026-12-07T19:29:48.154803+00:00"
+  },
+  {
+    "id": "cf4eada0-d18f-4ca3-8ad8-f83fbdd152f4",
+    "case_id": "DEMO-05-R2",
+    "provider": "mistral",
+    "technical": 33861,
+    "utc": "2026-12-07T19:30:38.796196+00:00"
+  },
+  {
+    "id": "321c6d72-f561-44ef-b6fb-164678f41fa4",
+    "case_id": "DEMO-05-R2",
+    "provider": "sol",
+    "technical": 19298,
+    "utc": "2026-12-07T19:30:46.336367+00:00"
+  },
+  {
+    "id": "3b69cf28-efb6-4b81-934b-7781ef6a7f27",
+    "case_id": "DEMO-01-R3",
+    "provider": "mistral",
+    "technical": 34113,
+    "utc": "2026-12-07T19:31:09.230307+00:00"
+  },
+  {
+    "id": "525d6561-d48d-4b39-9183-7f52e736c1c7",
+    "case_id": "DEMO-02-R3",
+    "provider": "mistral",
+    "technical": 34179,
+    "utc": "2026-12-07T19:31:39.507061+00:00"
+  },
+  {
+    "id": "96365531-24ef-45ef-bd44-6bec68aa70ad",
+    "case_id": "DEMO-E42-R3",
+    "provider": "mistral",
+    "technical": 36552,
+    "utc": "2026-12-07T19:32:09.866266+00:00"
+  },
+  {
+    "id": "df93098f-c18a-41f0-9949-e24c9670e7ac",
+    "case_id": "DEMO-E42-R3",
+    "provider": "sol",
+    "technical": 21476,
+    "utc": "2026-12-07T19:32:20.474791+00:00"
+  },
+  {
+    "id": "1cbe8bed-791e-479d-ae10-b7aa34c34797",
+    "case_id": "DEMO-05-R3",
+    "provider": "mistral",
+    "technical": 33861,
+    "utc": "2026-12-07T19:33:10.577521+00:00"
+  },
+  {
+    "id": "e1e0d9e1-beb0-4f98-905f-37a5a1d86404",
+    "case_id": "DEMO-05-R3",
+    "provider": "sol",
+    "technical": 19298,
+    "utc": "2026-12-07T19:33:20.060188+00:00"
+  }
+]
